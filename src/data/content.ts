@@ -351,6 +351,9 @@ export interface Work {
   imageLabel: Bi
   /** Optional real image, e.g. '/images/illuminations.jpg'. */
   image?: string
+  /** Screenshots for a project walkthrough, separate from its cover. */
+  gallery?: { src: string; title: Bi; caption: Bi }[]
+  imageCaption?: Bi
 }
 
 export const WORKS: Work[] = [
@@ -398,7 +401,7 @@ export const WORKS: Work[] = [
       en: 'Inaugural AI Summer School, Peking University',
       zh: '北京大学首届人工智能暑期学校',
     },
-    role: { en: 'Project Participant', zh: '项目参与者' },
+    role: { en: 'Project Team Leader', zh: '项目组长' },
     date: { en: 'Jul. 2026', zh: '2026 年 7 月' },
     summary: {
       en: 'Digital interpretation of historical sites through spatial analysis, heritage documentation and visualisation.',
@@ -415,7 +418,52 @@ export const WORKS: Work[] = [
       },
     ],
     imageLabel: { en: 'Sui-Tang Luoyang heritage sites', zh: '隋唐洛阳城遗产地' },
-    // image: '/images/luoyang-heritage.jpg',
+    image: '/images/luoyang/overview.webp',
+    imageCaption: {
+      en: 'The overview map connects seven heritage sites along the central axis of Sui-Tang Luoyang. Visitors can select a site to explore its location, historical role and relationship with the surrounding city.',
+      zh: '总览地图串联隋唐洛阳城中轴线上的七处遗产地。用户可选择建筑节点，了解其位置、历史功能及与周边城市空间的关系。',
+    },
+    links: [
+      {
+        label: { en: 'Explore the interactive project', zh: '体验交互项目' },
+        href: 'https://luoyangqitian0713.vercel.app/',
+      },
+    ],
+    // Source: 隋唐洛阳城中轴线遗址档案(1).pdf, pages 8, 13, 10, 15 and 17.
+    gallery: [
+      {
+        src: '/images/luoyang/ancient-present.webp',
+        title: { en: 'The Tianjie page', zh: '天街页面' },
+        caption: {
+          en: 'On the Tianjie page, visitors use a sliding divider to compare the present-day avenue with an architectural illustration. Historical explanations and a route-ordering activity introduce its role as a transport route and ceremonial space.',
+          zh: '天街页面通过滑动对照，将当代景观与建筑插画并置。用户可结合历史说明与朝会路径排序互动，理解天街作为交通主轴和礼仪通道的双重作用。',
+        },
+      },
+      {
+        src: '/images/luoyang/tiantang-interaction.webp',
+        title: { en: 'The Tiantang page', zh: '天堂页面' },
+        caption: {
+          en: 'The Tiantang page introduces the building through historical explanations, illustrations and an interactive activity. Visitors arrange its architectural layers to explore how the tower’s vertical structure is organised.',
+          zh: '天堂页面结合历史说明、建筑插画与互动活动介绍建筑。用户通过排列不同层级的建筑构件，理解天堂塔式建筑的垂直结构。',
+        },
+      },
+      {
+        src: '/images/luoyang/archive-overview.webp',
+        title: { en: 'The archive overview', zh: '档案总览页面' },
+        caption: {
+          en: 'The archive overview brings together the seven sites, major historical events and their sources. Its charts help visitors see which events connect different sites and follow these relationships into the supporting records.',
+          zh: '档案总览汇集七天建筑、重大历史事件及其资料来源。用户可通过图表了解哪些事件关联不同建筑，并沿着这些关系继续查阅相关记录。',
+        },
+      },
+      {
+        src: '/images/luoyang/evidence-atlas.webp',
+        title: { en: 'Tracing historical evidence', zh: '文献与考古证据图谱' },
+        caption: {
+          en: 'This page plots documentary and archaeological records by historical period and text volume. Visitors can compare the evidence available for different sites and trace individual entries back to their source material.',
+          zh: '这一页面按照历史年代与文本信息量呈现文献和考古记录。用户可比较不同建筑的证据分布，并从具体条目追溯对应的原始资料。',
+        },
+      },
+    ],
   },
   {
     slug: 'sanjiang-team-guangxi',

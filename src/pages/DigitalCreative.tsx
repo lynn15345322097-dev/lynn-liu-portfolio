@@ -29,12 +29,18 @@ export function DigitalCreative() {
             {WORKS.map((work) => (
               <Reveal key={work.slug}>
                 <article className="card">
-                  <PlaceholderFigure
-                    label={pick(work.imageLabel)}
-                    src={work.image}
-                    zoomable
-                    onClick={() => setZoom({ src: work.image, label: pick(work.imageLabel) })}
-                  />
+                  {work.gallery?.length ? (
+                    <Link className="work-card-preview" to={`/digital/${work.slug}`} aria-label={pick(work.title)}>
+                      <PlaceholderFigure label={pick(work.imageLabel)} src={work.image} />
+                    </Link>
+                  ) : (
+                    <PlaceholderFigure
+                      label={pick(work.imageLabel)}
+                      src={work.image}
+                      zoomable
+                      onClick={() => setZoom({ src: work.image, label: pick(work.imageLabel) })}
+                    />
+                  )}
                   <div className="card__body">
                     <div className="card__meta">
                       <span className="tag">{pick(work.programme)}</span>

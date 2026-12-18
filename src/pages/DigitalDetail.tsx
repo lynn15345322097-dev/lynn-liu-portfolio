@@ -42,33 +42,80 @@ export function DigitalDetail() {
 
       <section className="section">
         <div className="container">
-          <Reveal>
-            <div>
-              <h2 className="section-subtitle">{pick(UI.wdOverview)}</h2>
-              <div className="text-block" style={{ marginTop: 'var(--spacing-md)' }}>
-                {work.body.map((paragraph) => (
-                  <p className="teaser" key={paragraph.en} style={{ maxWidth: '70ch' }}>
-                    {pick(paragraph)}
-                  </p>
-                ))}
-              </div>
-              {work.links && work.links.length > 0 ? (
-                <div className="pub__links" style={{ marginTop: 'var(--spacing-md)' }}>
-                  {work.links.map((link) => (
-                    <a
-                      key={link.href}
-                      className="pub__link"
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {pick(link.label)} ↗
-                    </a>
+          <div className={work.gallery?.length ? 'work-showcase' : undefined}>
+            <Reveal>
+              <div>
+                <h2 className="section-subtitle">{pick(UI.wdOverview)}</h2>
+                <div className="text-block" style={{ marginTop: 'var(--spacing-md)' }}>
+                  {work.body.map((paragraph) => (
+                    <p className="teaser" key={paragraph.en} style={{ maxWidth: '70ch' }}>
+                      {pick(paragraph)}
+                    </p>
                   ))}
                 </div>
-              ) : null}
-            </div>
-          </Reveal>
+                {work.links && work.links.length > 0 ? (
+                  <div className="pub__links" style={{ marginTop: 'var(--spacing-md)' }}>
+                    {work.links.map((link) => (
+                      <a
+                        key={link.href}
+                        className={work.gallery?.length ? 'btn btn--primary' : 'pub__link'}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {pick(link.label)} ↗
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+            </Reveal>
+            {work.gallery?.length ? (
+              <Reveal className="work-showcase__cover">
+                <PlaceholderFigure
+                  label={pick(work.imageLabel)}
+                  src={work.image}
+                  ratio="wide"
+                  caption={work.imageCaption ? pick(work.imageCaption) : undefined}
+                  zoomable
+                  onClick={() => setZoom({ src: work.image, label: pick(work.imageLabel) })}
+                />
+              </Reveal>
+            ) : null}
+          </div>
+
+          {work.gallery?.length ? (
+            <section className="work-gallery" aria-labelledby="work-gallery-title">
+              <Reveal>
+                <h2 className="section-subtitle" id="work-gallery-title">
+                  {pick({ en: 'Interface & Interaction', zh: '界面与交互' })}
+                </h2>
+                <p className="caption work-gallery__hint">
+                  {pick({ en: 'Select an image to view it in full.', zh: '点击图片，查看完整界面。' })}
+                </p>
+              </Reveal>
+              <div className="work-gallery__grid">
+                {work.gallery.map((item, index) => (
+                  <Reveal key={item.src}>
+                    <article className="work-gallery__item">
+                      <h3 className="work-gallery__title">
+                        <span className="work-gallery__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                        {pick(item.title)}
+                      </h3>
+                      <PlaceholderFigure
+                        src={item.src}
+                        label={pick(item.title)}
+                        caption={pick(item.caption)}
+                        ratio="wide"
+                        zoomable
+                        onClick={() => setZoom({ src: item.src, label: pick(item.title) })}
+                      />
+                    </article>
+                  </Reveal>
+                ))}
+              </div>
+            </section>
+          ) : null}
 
           <div className="text-block" style={{ marginTop: 'var(--spacing-xl)' }}>
             <h2 className="section-subtitle">{pick(UI.wdDetails)}</h2>
@@ -82,17 +129,19 @@ export function DigitalDetail() {
             </div>
           </div>
 
-          <Reveal>
-            <div style={{ marginTop: 'var(--spacing-xl)' }}>
-              <PlaceholderFigure
-                label={pick(work.imageLabel)}
-                src={work.image}
-                ratio="wide"
-                zoomable
-                onClick={() => setZoom({ src: work.image, label: pick(work.imageLabel) })}
-              />
-            </div>
-          </Reveal>
+          {!work.gallery?.length ? (
+            <Reveal>
+              <div style={{ marginTop: 'var(--spacing-xl)' }}>
+                <PlaceholderFigure
+                  label={pick(work.imageLabel)}
+                  src={work.image}
+                  ratio="wide"
+                  zoomable
+                  onClick={() => setZoom({ src: work.image, label: pick(work.imageLabel) })}
+                />
+              </div>
+            </Reveal>
+          ) : null}
         </div>
       </section>
 
