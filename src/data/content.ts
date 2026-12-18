@@ -36,12 +36,12 @@ export const BIO: { paragraphs: Bi[] } = {
       zh: '在攻读学位的同时，我还修读了两门微专业：数字文化遗产与博物馆管理、智能视听媒介与交互。博物馆学的学习为我打开了一组全新的问题：电影如何被收藏、保存、展示与记忆。',
     },
     {
-      en: 'These questions have taken me to film museums, archives, former film studios and private collections across China. Drawing on museology, media archaeology and digital humanities, my current research examines how film heritage is organised, interpreted and made accessible, with particular attention to the material histories, local memories and cultural practices that often remain overlooked.',
-      zh: '这些问题带我走访了中国各地的电影博物馆、档案馆、旧制片厂与私人收藏。运用博物馆学、媒介考古学与数字人文的方法，我目前的研究考察电影遗产如何被组织、阐释并开放，特别关注那些常常被忽视的物质历史、地方记忆与文化实践。',
+      en: 'These questions have taken me to film museums, archives, former film studios and private collections across China. Drawing on museology, media archaeology and digital humanities, my current research examines how audiovisual heritage is organised, interpreted and made accessible, with particular attention to the material histories, local memories and cultural practices that often remain overlooked.',
+      zh: '这些问题带我走访了中国各地的电影博物馆、档案馆、旧制片厂与私人收藏。运用博物馆学、媒介考古学与数字人文的方法，我目前的研究考察视听遗产如何被组织、阐释并开放，特别关注那些常常被忽视的物质历史、地方记忆与文化实践。',
     },
     {
-      en: 'Through my fieldwork, I became increasingly aware of how much of China’s film heritage remains dispersed across institutions, private collections and personal memories. This led me to explore how digital methods might help document these materials, uncover relationships between them and make overlooked histories more accessible.',
-      zh: '通过田野调查，我越来越意识到，中国的电影遗产有相当一部分仍然分散于各机构、私人收藏与个人记忆之中。这促使我去探索数字方法如何帮助记录这些材料、发现它们之间的联系，并让被忽视的历史更易被触及。',
+      en: 'Through my fieldwork, I became increasingly aware of how much of China’s audiovisual heritage remains dispersed across institutions, private collections and personal memories. This led me to explore how digital methods might help document these materials, uncover relationships between them and make overlooked histories more accessible.',
+      zh: '通过田野调查，我越来越意识到，中国的视听遗产有相当一部分仍然分散于各机构、私人收藏与个人记忆之中。这促使我去探索数字方法如何帮助记录这些材料、发现它们之间的联系，并让被忽视的历史更易被触及。',
     },
     {
       en: 'I have since been exploring digital mapping, database design and knowledge organisation in my research. I am particularly interested in how digital infrastructures shape what can be discovered, remembered and creatively reimagined, and how they might accommodate forms of cultural knowledge that resist standardisation.',
