@@ -517,19 +517,23 @@ export const CURATORIAL_PROJECTS: CuratorialProject[] = [
       en: 'SPIRIT Film (Campus Film Screening & Exchange Society)',
       zh: 'SPIRIT 电影社（校园影像放映与交流社团）',
     },
-    role: { en: 'Curator and Discussion Moderator', zh: '策展人、映后讨论主持' },
+    role: { en: 'Film Curator and Discussion Moderator', zh: '电影策展人、映后讨论主持' },
     period: { en: 'Sep. 2025 – Sep. 2026', zh: '2025 年 9 月 – 2026 年 9 月' },
     summary: {
-      en: 'Curating documentary and art-film screenings with moderated post-screening discussions, in collaboration with three film and oral-history organisations.',
-      zh: '策划纪录片与艺术电影放映及映后讨论，并与三家影像 / 口述史机构合作。',
+      en: 'Curated screenings of art cinema, independent documentaries and rarely screened works, with a particular focus on marginalised voices, underrepresented communities and cinematic practices beyond mainstream distribution.',
+      zh: '策划艺术电影、独立纪录片与难得一见的影像作品放映，尤其关注边缘群体、代表性不足的社群以及主流发行体系之外的影像实践。',
     },
     body: [
       {
-        en: 'Curate documentary and art film screenings and moderated post-screening discussions.',
-        zh: '策划纪录片与艺术电影放映，并主持映后讨论。',
+        en: 'Curated screenings of art cinema, independent documentaries and rarely screened works, with a particular focus on marginalised voices, underrepresented communities and cinematic practices beyond mainstream distribution.',
+        zh: '策划艺术电影、独立纪录片与难得一见的影像作品放映，尤其关注边缘群体、代表性不足的社群以及主流发行体系之外的影像实践。',
       },
       {
-        en: 'Collaborated with the Cui Yongyuan (崔永元) Oral History Center, Aotujing (凹凸镜), and FIRST International Film Festival.',
+        en: 'Moderated post-screening discussions, encouraging critical engagement with film aesthetics, cultural representation and the social realities of marginalised lives.',
+        zh: '主持映后讨论，鼓励观众对电影美学、文化再现与边缘群体的社会现实进行批判性思考。',
+      },
+      {
+        en: 'Collaborated with the Cui Yongyuan Oral History Center, Aotujing (凹凸镜) and FIRST International Film Festival.',
         zh: '与崔永元口述历史研究中心、凹凸镜及 FIRST 青年电影展合作。',
       },
     ],
@@ -567,18 +571,12 @@ export const EDUCATION: EducationItem[] = [
     details: [
       { en: 'GPA: 3.98 · Rank: 2/18', zh: 'GPA：3.98 · 排名：2/18' },
       {
-        text: {
-          en: 'Micro-credential: Digital Cultural Heritage and Museum Management, Sep. 2025 – Jan. 2026',
-          zh: '微专业：数字文化遗产与博物馆管理，2025 年 9 月 – 2026 年 1 月',
-        },
-        href: 'https://mp.weixin.qq.com/s/2PDdn5sZeitDjyQkP754zA',
+        en: 'Micro-credential: Digital Cultural Heritage and Museum Management, Sep. 2025 – Jan. 2026',
+        zh: '微专业：数字文化遗产与博物馆管理，2025 年 9 月 – 2026 年 1 月',
       },
       {
-        text: {
-          en: 'Micro-credential: Intelligent Audiovisual Media and Interaction, Mar. – Jul. 2026',
-          zh: '微专业：智能视听媒介与交互，2026 年 3 月 – 7 月',
-        },
-        href: 'https://icuc.cuc.edu.cn/2025/0827/c2653a259433/page.htm',
+        en: 'Micro-credential: Intelligent Audiovisual Media and Interaction, Mar. – Jul. 2026',
+        zh: '微专业：智能视听媒介与交互，2026 年 3 月 – 7 月',
       },
     ],
   },
@@ -985,12 +983,6 @@ export const PUBLICATIONS: PublicationGroup[] = [
           {
             en: 'It further investigates how digital technologies, distribution platforms and cultural industries shape the visibility and circulation of traditional culture. Particular attention is paid to the tensions between cultural specificity and international intelligibility, asking whether cross-cultural communication facilitates mutual understanding or risks producing cultural simplification, stereotypes and spectacle.',
             zh: '文章进一步探讨数字技术、发行平台与文化工业如何塑造传统文化的可见度与流通。研究特别关注文化特殊性与国际可理解性之间的张力，追问跨文化传播是在促进相互理解，还是可能带来文化简化、刻板印象与奇观化。',
-          },
-        ],
-        links: [
-          {
-            label: { en: 'Full text on CNKI', zh: '中国知网全文' },
-            href: 'https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00ToBZyONq9f_XXnK6FaB-ldo-Dgt6tLVqYWV2iFWgOYj-jp0q8ewsvVZi487WwD4oE5R6MoOaqzUB0OPqR3yxCFbJ0wSEBAA4nCNmx3b030JCMHuykSez2XRXZTPRUiS-3mSiXHLSMyY3gq2AWWFCi0UhhFK30_R4AVx1ob7ewxFOQ==',
           },
         ],
       },
