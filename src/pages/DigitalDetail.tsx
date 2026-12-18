@@ -52,6 +52,21 @@ export function DigitalDetail() {
                   </p>
                 ))}
               </div>
+              {work.links && work.links.length > 0 ? (
+                <div className="pub__links" style={{ marginTop: 'var(--spacing-md)' }}>
+                  {work.links.map((link) => (
+                    <a
+                      key={link.href}
+                      className="pub__link"
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {pick(link.label)} ↗
+                    </a>
+                  ))}
+                </div>
+              ) : null}
             </div>
           </Reveal>
 

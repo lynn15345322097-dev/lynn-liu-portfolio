@@ -488,6 +488,16 @@ p {
   top: calc(var(--topbar-height) + var(--spacing-lg));
 }
 
+/* Real portrait photos keep their own proportions instead of being cropped. */
+.split__aside .figure:has(img) {
+  aspect-ratio: auto;
+}
+
+.split__aside .figure:has(img) img {
+  display: block;
+  height: auto;
+}
+
 /* ============================================================
    Typography helpers
    ============================================================ */
@@ -1541,6 +1551,18 @@ p {
 .pub__link {
   color: var(--color-feature-blue);
   font-weight: 700;
+}
+
+.card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.card__links .pub__link {
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
 }
 
 /* CSSCI / CSCD info tooltip — a small ⓘ after the note that reveals the explanation */

@@ -14,7 +14,7 @@ import type { Bi } from '../i18n'
  * ------------------------------------------------------------------ */
 export const SITE_IMAGES = {
   hero: '',      // e.g. '/images/hero.jpg'
-  portrait: '',  // e.g. '/images/portrait.jpg'
+  portrait: '/images/portrait.jpg',
 }
 
 /* ------------------------------------------------------------------ *
@@ -78,17 +78,17 @@ export const RESEARCH_INTERESTS: ResearchInterest[] = [
     ],
   },
   {
-    key: 'criticism',
+    key: 'creative-heritage',
     num: '02',
-    title: { en: 'Art Criticism & Visual Culture', zh: '艺术批评与视觉文化' },
+    title: { en: 'Creative Heritage & Digital Culture', zh: '创意遗产与数字文化' },
     body: {
-      en: 'Modern and contemporary Chinese art criticism, cultural subjectivity, and the visual culture of AI-generated art.',
-      zh: '中国近现代艺术批评史、中华文化主体性，以及人工智能艺术创作的视觉文化。',
+      en: 'Creative reuse of cultural heritage, AI-mediated artistic practices, participatory storytelling and the relationship between cultural memory and creative expression.',
+      zh: '文化遗产的创造性再利用、人工智能介导的艺术实践、参与式叙事，以及文化记忆与创意表达之间的关系。',
     },
     tags: [
-      { en: 'Art Criticism', zh: '艺术批评' },
-      { en: 'Visual Culture', zh: '视觉文化' },
-      { en: 'AI Art', zh: 'AI 艺术' },
+      { en: 'Creative Reuse', zh: '创造性再利用' },
+      { en: 'AI-Mediated Art', zh: 'AI 介导艺术' },
+      { en: 'Participatory Storytelling', zh: '参与式叙事' },
     ],
   },
   {
@@ -346,6 +346,8 @@ export interface Work {
   summary: Bi
   /** Detail-page paragraphs, in order. */
   body: Bi[]
+  /** Optional external links (e.g. the published video). */
+  links?: { label: Bi; href: string }[]
   imageLabel: Bi
   /** Optional real image, e.g. '/images/illuminations.jpg'. */
   image?: string
@@ -434,6 +436,12 @@ export const WORKS: Work[] = [
       {
         en: 'Work published through the official channels of Tsinghua University’s Rural Revitalisation Workstation and local cultural authorities.',
         zh: '作品通过清华大学乡村振兴工作站及当地文化主管部门的官方渠道发布。',
+      },
+    ],
+    links: [
+      {
+        label: { en: 'Watch the AIGC video on Douyin', zh: '在抖音观看 AIGC 短片' },
+        href: 'https://v.douyin.com/IyGHIGKqY9I/',
       },
     ],
     imageLabel: { en: 'A Portrait of Sanjiang (generative AI)', zh: '《三江图景》（生成式人工智能）' },

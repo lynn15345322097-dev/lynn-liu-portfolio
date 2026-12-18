@@ -47,6 +47,21 @@ export function DigitalCreative() {
                       {work.award ? ` · ${pick(work.award)}` : ''}
                     </div>
                     <p className="card__teaser">{pick(work.summary)}</p>
+                    {work.links && work.links.length > 0 ? (
+                      <div className="card__links">
+                        {work.links.map((link) => (
+                          <a
+                            key={link.href}
+                            className="pub__link"
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            {pick(link.label)} ↗
+                          </a>
+                        ))}
+                      </div>
+                    ) : null}
                   </div>
                 </article>
               </Reveal>
