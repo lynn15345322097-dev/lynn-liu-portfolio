@@ -9,6 +9,7 @@ interface PlaceholderFigureProps {
   zoomable?: boolean
   onClick?: () => void
   caption?: string
+  fit?: 'cover' | 'contain'
 }
 
 /**
@@ -23,6 +24,7 @@ export function PlaceholderFigure({
   zoomable = false,
   onClick,
   caption,
+  fit,
 }: PlaceholderFigureProps) {
   const ratioClass =
     ratio === 'wide' ? 'figure--ratio-wide' : ratio === 'portrait' ? 'figure--ratio-portrait' : 'figure--ratio'
@@ -46,7 +48,7 @@ export function PlaceholderFigure({
         aria-label={zoomable ? `Enlarge: ${label}` : undefined}
       >
         {src ? (
-          <img src={asset(src)} alt={label} loading="lazy" />
+          <img src={asset(src)} alt={label} loading="lazy" style={fit ? { objectFit: fit } : undefined} />
         ) : (
           <div className="figure__placeholder">
             <span className="glyph" aria-hidden="true">

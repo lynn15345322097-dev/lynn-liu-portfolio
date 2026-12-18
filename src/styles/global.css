@@ -1446,6 +1446,27 @@ p {
   border-bottom: var(--border-thin);
 }
 
+.conf__item--with-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--spacing-xl);
+}
+
+.conf__copy,
+.conf__photo {
+  min-width: 0;
+}
+
+.conf__photo .figure {
+  aspect-ratio: 3 / 2;
+  background: var(--color-sky-pale);
+}
+
+.conf__photo .figure img {
+  object-fit: contain;
+}
+
 .conf__name {
   font-size: var(--text-heading-3);
   line-height: 1.35;
@@ -1947,6 +1968,7 @@ p {
 
 @media (max-width: 768px) {
   .topbar__nav { display: none; }
+  .conf__item--with-photo { grid-template-columns: 1fr; gap: var(--spacing-md); }
   .topbar__actions { margin-left: auto; }
   .topbar__actions .lang-toggle { display: none; }
   .nav-toggler { display: flex; }

@@ -4,6 +4,7 @@ import { useLang, UI } from '../i18n'
 import { RESEARCH_PROJECTS, PUBLICATIONS } from '../data/content'
 import { Reveal } from '../components/Reveal'
 import { PlaceholderFigure } from '../components/PlaceholderFigure'
+import { Lightbox } from '../components/Lightbox'
 import { SectionHeading } from '../components/SectionHeading'
 
 const FEATURED_PROJECTS = ['geographies-of-film-heritage', 'technological-change-film-media']
@@ -12,6 +13,7 @@ export function Research() {
   const { pick } = useLang()
   const [openGroups, setOpenGroups] = useState<Record<string, boolean>>({})
   const [openProjects, setOpenProjects] = useState(false)
+  const [zoom, setZoom] = useState<{ src: string; label: string } | null>(null)
 
   const featuredProjects = RESEARCH_PROJECTS.filter((p) => FEATURED_PROJECTS.includes(p.slug)).sort(
     (a, b) => FEATURED_PROJECTS.indexOf(a.slug) - FEATURED_PROJECTS.indexOf(b.slug),
@@ -156,25 +158,42 @@ export function Research() {
                         </h4>
                         <div className="conf__list">
                           {group.papers.map((paper) => (
-                            <div className="conf__item" key={paper.name.en}>
-                              <h5 className="conf__name">{pick(paper.name)}</h5>
-                              <div className="conf__date">{pick(paper.date)}</div>
-                              {paper.paperTitle ? (
-                                <p className="conf__paper">{pick(paper.paperTitle)}</p>
-                              ) : null}
-                              {paper.acceptance ? (
-                                <p className="conf__acceptance">{pick(paper.acceptance)}</p>
-                              ) : null}
-                              <p className="conf__organiser">{pick(paper.organiser)}</p>
-                              {paper.abstract && paper.abstract.length > 0 ? (
-                                <details className="pub__more">
-                                  <summary className="pub__summary">{pick(UI.pubOverview)}</summary>
-                                  <div className="pub__abstract">
-                                    {paper.abstract.map((paragraph) => (
-                                      <p key={paragraph.en}>{pick(paragraph)}</p>
-                                    ))}
-                                  </div>
-                                </details>
+                            <div className={`conf__item${paper.photo ? ' conf__item--with-photo' : ''}`} key={paper.name.en}>
+                              <div className="conf__copy">
+                                <h5 className="conf__name">{pick(paper.name)}</h5>
+                                <div className="conf__date">{pick(paper.date)}</div>
+                                {paper.paperTitle ? (
+                                  <p className="conf__paper">{pick(paper.paperTitle)}</p>
+                                ) : null}
+                                {paper.acceptance ? (
+                                  <p className="conf__acceptance">{pick(paper.acceptance)}</p>
+                                ) : null}
+                                <p className="conf__organiser">{pick(paper.organiser)}</p>
+                                {paper.abstract && paper.abstract.length > 0 ? (
+                                  <details className="pub__more">
+                                    <summary className="pub__summary">{pick(UI.pubOverview)}</summary>
+                                    <div className="pub__abstract">
+                                      {paper.abstract.map((paragraph) => (
+                                        <p key={paragraph.en}>{pick(paragraph)}</p>
+                                      ))}
+                                    </div>
+                                  </details>
+                                ) : null}
+                              </div>
+                              {paper.photo ? (
+                                <div className="conf__photo">
+                                  <PlaceholderFigure
+                                    src={paper.photo.src}
+                                    label={pick(paper.photo.caption)}
+                                    caption={pick(paper.photo.caption)}
+                                    zoomable
+                                    onClick={() => {
+                                      if (paper.photo) {
+                                        setZoom({ src: paper.photo.src, label: pick(paper.photo.caption) })
+                                      }
+                                    }}
+                                  />
+                                </div>
                               ) : null}
                             </div>
                           ))}
@@ -222,7 +241,7 @@ export function Research() {
               <Reveal key={project.slug}>
                 <article className="card">
                   <Link to={`/research/${project.slug}`} className="card__preview" aria-label={pick(project.title)}>
-                    <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" />
+                    <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" fit={project.imageFull ? 'contain' : undefined} />
                   </Link>
                   <div className="card__body">
                     <div className="card__meta">
@@ -266,7 +285,7 @@ export function Research() {
                             className="card__preview"
                             aria-label={pick(project.title)}
                           >
-                            <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" />
+                            <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" fit={project.imageFull ? 'contain' : undefined} />
                           </Link>
                           <div className="card__body">
                             <div className="card__meta">
@@ -290,6 +309,7 @@ export function Research() {
           ) : null}
         </div>
       </section>
+      {zoom ? <Lightbox src={zoom.src} label={zoom.label} onClose={() => setZoom(null)} /> : null}
     </div>
   )
 }

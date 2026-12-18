@@ -1,13 +1,17 @@
+import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useLang, UI } from '../i18n'
 import { getResearchProject } from '../data/content'
 import { Reveal } from '../components/Reveal'
 import { PlaceholderFigure } from '../components/PlaceholderFigure'
+import { Lightbox } from '../components/Lightbox'
+import { asset } from '../lib/asset'
 import { NotFound } from './NotFound'
 
 export function ResearchDetail() {
   const { slug } = useParams()
   const { pick } = useLang()
+  const [zoomOpen, setZoomOpen] = useState(false)
   const project = slug ? getResearchProject(slug) : undefined
 
   if (!project) {
@@ -19,6 +23,27 @@ export function ResearchDetail() {
     { label: pick(UI.rdPeriod), value: pick(project.period) },
     ...(project.funder ? [{ label: pick(UI.rdFunder), value: pick(project.funder) }] : []),
   ]
+
+  const projectFigure = (
+    <Reveal>
+      <div style={{ marginTop: 'var(--spacing-xl)' }}>
+        <PlaceholderFigure
+          label={pick(project.imageLabel)}
+          src={project.image}
+          ratio="wide"
+          fit={project.imageFull ? 'contain' : undefined}
+          caption={project.imageCaption ? pick(project.imageCaption) : undefined}
+          zoomable={Boolean(project.image)}
+          onClick={project.image ? () => setZoomOpen(true) : undefined}
+        />
+        {project.imageFull ? (
+          <a className="pub__link" href={asset(project.imageFull)} target="_blank" rel="noopener noreferrer">
+            {pick({ en: 'View the full-resolution map', zh: '查看高清地图' })} ↗
+          </a>
+        ) : null}
+      </div>
+    </Reveal>
+  )
 
   return (
     <div className="page">
@@ -50,6 +75,8 @@ export function ResearchDetail() {
             </div>
           </Reveal>
 
+          {project.image ? projectFigure : null}
+
           <div className="text-block" style={{ marginTop: 'var(--spacing-xl)' }}>
             <h2 className="section-subtitle">{pick(UI.rdDetails)}</h2>
             <div className="detail-rows">
@@ -62,13 +89,12 @@ export function ResearchDetail() {
             </div>
           </div>
 
-          <Reveal>
-            <div style={{ marginTop: 'var(--spacing-xl)' }}>
-              <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" />
-            </div>
-          </Reveal>
+          {!project.image ? projectFigure : null}
         </div>
       </section>
+      {zoomOpen && project.image ? (
+        <Lightbox src={project.imageFull ?? project.image} label={pick(project.imageLabel)} onClose={() => setZoomOpen(false)} />
+      ) : null}
     </div>
   )
 }

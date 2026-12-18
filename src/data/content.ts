@@ -145,6 +145,9 @@ export interface ResearchProject {
   /** Optional real image, e.g. '/images/film-geo-atlas.jpg'.
       Leave undefined to keep the labelled placeholder. */
   image?: string
+  /** Full-resolution image requested only when opening the viewer. */
+  imageFull?: string
+  imageCaption?: Bi
 }
 
 export const RESEARCH_PROJECTS: ResearchProject[] = [
@@ -238,8 +241,13 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
         zh: '开发 Film Geo Atlas，一个整合空间制图与结构化遗产数据的 GIS 研究平台，用以考察电影遗产如何被保存、展示并向公众阐释。',
       },
     ],
-    imageLabel: { en: 'Film Geo Atlas (GIS platform)', zh: 'Film Geo Atlas（GIS 平台）' },
-    // image: '/images/film-geo-atlas.jpg',
+    imageLabel: { en: 'FilmGeo Atlas: map and register of 42 film heritage exhibition sites', zh: 'FilmGeo Atlas：42 个电影遗产展示空间的分布图与名录' },
+    image: '/images/research/filmgeo-atlas-42-preview.webp',
+    imageFull: '/images/research/filmgeo-atlas-42-full.png',
+    imageCaption: {
+      en: 'An indicative map of 42 film heritage exhibition sites across 22 provincial-level areas, grouped into four research categories. Some positions are approximated at city or county level.',
+      zh: '展示 42 个电影遗产展示空间在 22 个省级行政区的分布，并按四类研究类型区分。部分点位采用城市或区县级近似位置。',
+    },
   },
   {
     slug: 'playwriting-talent-development',
@@ -1035,6 +1043,8 @@ export interface Publication {
 export interface ConferencePaper {
   name: Bi
   date: Bi
+  /** Optional presentation photo, with a bilingual caption. */
+  photo?: { src: string; caption: Bi }
   /** Paper title, shown in italics. Omit for general presentations. */
   paperTitle?: Bi
   /** Acceptance / selectivity note, e.g. "Paper accepted. …". */
@@ -1085,6 +1095,10 @@ export const PUBLICATIONS: PublicationGroup[] = [
       {
         name: { en: 'Beijing International Film Festival Young Scholars Forum', zh: '北京国际电影节青年学者论坛' },
         date: { en: 'April 2026', zh: '2026 年 4 月' },
+        photo: {
+          src: '/images/conferences/beijing-film-festival-2026.jpg',
+          caption: { en: 'Forum presentation · April 2026', zh: '论坛发言现场 · 2026 年 4 月' },
+        },
         paperTitle: {
           en: 'Ontological Nostalgia in the Digital Age: Rethinking Cinema through the Film Museum',
           zh: '数字时代的本体论乡愁：通过电影博物馆重新思考电影',
