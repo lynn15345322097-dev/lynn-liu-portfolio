@@ -1,4 +1,5 @@
 import type { KeyboardEvent } from 'react'
+import { asset } from '../lib/asset'
 
 interface PlaceholderFigureProps {
   label: string
@@ -45,7 +46,7 @@ export function PlaceholderFigure({
         aria-label={zoomable ? `Enlarge: ${label}` : undefined}
       >
         {src ? (
-          <img src={src} alt={label} loading="lazy" />
+          <img src={asset(src)} alt={label} loading="lazy" />
         ) : (
           <div className="figure__placeholder">
             <span className="glyph" aria-hidden="true">

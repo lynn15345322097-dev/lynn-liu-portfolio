@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { asset } from '../lib/asset'
 
 interface LightboxProps {
   /** Real image URL to enlarge, if one exists. */
@@ -31,7 +32,7 @@ export function Lightbox({ src, label, onClose }: LightboxProps) {
         ×
       </button>
       {src ? (
-        <img src={src} alt={label} />
+        <img src={asset(src)} alt={label} />
       ) : (
         <div
           className="figure__placeholder"
