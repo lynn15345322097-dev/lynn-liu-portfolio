@@ -347,7 +347,7 @@ export interface Work {
   /** Detail-page paragraphs, in order. */
   body: Bi[]
   /** Optional external links (e.g. the published video). */
-  links?: { label: Bi; href: string }[]
+  links?: { label: Bi; href: string; note?: Bi }[]
   imageLabel: Bi
   /** Optional real image, e.g. '/images/illuminations.jpg'. */
   image?: string
@@ -427,6 +427,7 @@ export const WORKS: Work[] = [
       {
         label: { en: 'Explore the interactive project', zh: '体验交互项目' },
         href: 'https://luoyangqitian0713.vercel.app/',
+        note: { en: 'English version coming soon', zh: '后续将推出英文版本' },
       },
     ],
     // Source: 隋唐洛阳城中轴线遗址档案(1).pdf, pages 8, 13, 10, 15 and 17.

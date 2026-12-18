@@ -56,15 +56,17 @@ export function DigitalDetail() {
                 {work.links && work.links.length > 0 ? (
                   <div className="pub__links" style={{ marginTop: 'var(--spacing-md)' }}>
                     {work.links.map((link) => (
-                      <a
-                        key={link.href}
-                        className={work.gallery?.length ? 'btn btn--primary' : 'pub__link'}
-                        href={link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        {pick(link.label)} ↗
-                      </a>
+                      <div className="work-link" key={link.href}>
+                        <a
+                          className={work.gallery?.length ? 'btn btn--primary' : 'pub__link'}
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {pick(link.label)} ↗
+                        </a>
+                        {link.note ? <span className="caption">{pick(link.note)}</span> : null}
+                      </div>
                     ))}
                   </div>
                 ) : null}

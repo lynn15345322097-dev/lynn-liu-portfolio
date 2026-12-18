@@ -56,15 +56,17 @@ export function DigitalCreative() {
                     {work.links && work.links.length > 0 ? (
                       <div className="card__links">
                         {work.links.map((link) => (
-                          <a
-                            key={link.href}
-                            className="pub__link"
-                            href={link.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                          >
-                            {pick(link.label)} ↗
-                          </a>
+                          <div className="work-link" key={link.href}>
+                            <a
+                              className="pub__link"
+                              href={link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {pick(link.label)} ↗
+                            </a>
+                            {link.note ? <span className="caption">{pick(link.note)}</span> : null}
+                          </div>
                         ))}
                       </div>
                     ) : null}

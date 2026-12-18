@@ -1994,6 +1994,13 @@ p {
   display: block;
 }
 
+.work-link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-xs) var(--spacing-sm);
+}
+
 .work-gallery {
   margin-top: var(--spacing-xxl);
   padding-top: var(--spacing-xl);
