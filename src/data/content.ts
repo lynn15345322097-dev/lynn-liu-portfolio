@@ -944,103 +944,6 @@ export const CSCD_NOTE: { title: Bi; body: Bi } = {
 
 export const PUBLICATIONS: PublicationGroup[] = [
   {
-    key: 'journal',
-    label: { en: 'Journal Articles', zh: '期刊论文' },
-    items: [
-      {
-        text: {
-          en: 'Cheng, Y., & Liu, X. (Forthcoming). Constructing Cultural Identity in Contemporary Chinese Documentaries: Narrative Strategies and Semiotic Practices. China Television.',
-          zh: 'Cheng, Y., & Liu, X.（待刊）。中国当代纪录片中的文化身份建构：叙事策略与符号实践。《中国电视》。',
-        },
-        venue: { en: 'China Television', zh: '《中国电视》' },
-        note: { en: 'CSSCI · Invited Article · Expected early 2027', zh: 'CSSCI · 邀约稿件 · 预计 2027 年初' },
-        tooltip: CSSCI_NOTE,
-      },
-      {
-        text: {
-          en: 'Liu, X. (Forthcoming). Beyond Film Preservation: Digital Approaches to Safeguarding China’s Film Heritage Systems. Journal of Northwest University (Natural Science Edition).',
-          zh: 'Liu, X.（待刊）。超越电影保护：中国电影遗产体系数字化守护路径。《西北大学学报（自然科学版）》。',
-        },
-        venue: { en: 'Journal of Northwest University (Natural Science Edition)', zh: '《西北大学学报（自然科学版）》' },
-        note: { en: 'CSCD Core · WJCI Q2 · Forthcoming', zh: 'CSCD 核心库 · WJCI Q2 · 待刊' },
-        tooltip: CSCD_NOTE,
-        abstract: [
-          {
-            en: 'Chinese film heritage is embodied not only in film texts but also in technical equipment, production processes, industrial spaces and the practical knowledge of film workers. However, these resources are distributed across film archives, museums, former film studios and private collections, with considerable differences in their classification, metadata description and digital organization. While the digitization of individual objects preserves their physical appearance and basic information, it often fails to capture the historical relationships between them, leaving the technological systems underlying film production, circulation and exhibition inadequately documented and interpreted.',
-            zh: '中国电影遗产不仅存在于影片文本之中，也存在于技术设备、制作工艺、工业空间以及电影从业者的实践知识之中。然而，这些资源分散于电影档案馆、博物馆、旧电影制片厂与私人收藏，其分类方式、元数据描述与数字组织存在较大差异。对单个对象的数字化虽保存了其外观与基本信息，却往往难以呈现对象之间的历史关联，使支撑电影生产、流通与放映的技术体系得不到充分的记录与阐释。',
-          },
-          {
-            en: 'To address this issue, this study proposes a Technical System Preservation (TSP) framework based on a survey of 42 film heritage preservation and exhibition sites in China. It conceptualizes film heritage through four interconnected dimensions: hardware, production processes, spatial environments and technical knowledge. It further explores the application of heterogeneous metadata integration, 3D modelling, GIS-based spatial mapping and knowledge graphs to the relational preservation of film heritage. A prototype platform, Film Geo Atlas, is developed to preliminarily examine approaches to the structured organization, spatial representation and semantic linkage of diverse heritage resources.',
-            zh: '为解决这一问题，本研究基于对中国 42 处电影遗产保存与展示场所的调查，提出“技术体系保护”（TSP）框架。该框架从硬件、制作工艺、空间环境与技术知识四个相互关联的维度来界定电影遗产，并进一步探讨异构元数据整合、三维建模、基于 GIS 的空间制图与知识图谱在电影遗产关联性保存中的应用。研究开发了原型平台 Film Geo Atlas，初步检验对多元遗产资源进行结构化组织、空间呈现与语义关联的方法。',
-          },
-        ],
-      },
-      {
-        text: {
-          en: 'Cheng, Y., & Liu, X. (2026). Documentary Films as a Medium of Cross-Cultural Communication: The Representation and Circulation of Traditional Chinese Culture. Chinese Editors Journal, (3), 11–17.',
-          zh: 'Cheng, Y., & Liu, X.（2026）。纪录片作为跨文化传播媒介：中国传统文化的再现与流通。《中国编辑》，(3)，11–17。',
-        },
-        venue: { en: 'Chinese Editors Journal, (3), 11–17', zh: '《中国编辑》，(3)，11–17' },
-        note: { en: 'CSSCI', zh: 'CSSCI' },
-        tooltip: CSSCI_NOTE,
-        abstract: [
-          {
-            en: 'This article examines how documentaries construct and translate representations of traditional Chinese culture for international audiences. Through selected case studies, it explores how filmmakers select and frame cultural symbols, whose perspectives shape these representations, and how cultural meanings shift across different cultural contexts.',
-            zh: '本文考察纪录片如何为国际受众建构并转译中国传统文化的再现。通过选取的案例，文章探讨电影创作者如何选择与框定文化符号、谁的视角塑造了这些再现，以及文化意义如何在不同的文化语境中发生迁移。',
-          },
-          {
-            en: 'It further investigates how digital technologies, distribution platforms and cultural industries shape the visibility and circulation of traditional culture. Particular attention is paid to the tensions between cultural specificity and international intelligibility, asking whether cross-cultural communication facilitates mutual understanding or risks producing cultural simplification, stereotypes and spectacle.',
-            zh: '文章进一步探讨数字技术、发行平台与文化工业如何塑造传统文化的可见度与流通。研究特别关注文化特殊性与国际可理解性之间的张力，追问跨文化传播是在促进相互理解，还是可能带来文化简化、刻板印象与奇观化。',
-          },
-        ],
-      },
-    ],
-  },
-  {
-    key: 'chapters',
-    label: { en: 'Book Chapters & Research Reports', zh: '书章与研究报告' },
-    items: [
-      {
-        text: {
-          en: 'Jia, J., & Liu, X. (Forthcoming). Key Issues in the History of Modern and Contemporary Chinese Art Criticism. In J. Yang (Ed.), A History of Modern and Contemporary Chinese Art Criticism (1840–2025). Beijing: Communication University of China Press.',
-          zh: 'Jia, J., & Liu, X.（待出）。中国近现代艺术批评史的若干关键问题。载 J. Yang（编）《中国近现代艺术批评史（1840–2025）》。北京：中国传媒大学出版社。',
-        },
-        venue: { en: 'A History of Modern and Contemporary Chinese Art Criticism (1840–2025), CUC Press', zh: '《中国近现代艺术批评史（1840–2025）》，中国传媒大学出版社' },
-        abstract: [
-          {
-            en: 'This study examines the historical development of Chinese art criticism through three interconnected dimensions: the evolution of critical concepts, the transformation of critical genres and media, and the changing identities of art critics. It investigates how traditional Chinese aesthetic concepts, such as qi yun (spirit resonance), yi jing (artistic conception), and bi mo (brushwork and ink), have been reinterpreted in modern art criticism, alongside the introduction and localization of Western theories. It further explores how different forms of critical writing shape the production and circulation of artistic knowledge, and how critics negotiate their authority across academic, curatorial, institutional and digital contexts. Ultimately, the study examines how the theoretical language, discursive power and institutional structures of Chinese art criticism have been negotiated and reconstructed in modern China.',
-            zh: '本研究从三个相互关联的维度考察中国艺术批评的历史发展：批评观念的演变、批评文体与媒介的转变，以及批评家身份的变迁。研究探讨气韵、意境、笔墨等中国传统美学概念如何在现代艺术批评中被重新阐释，以及西方理论的引入与本土化过程。文章进一步分析不同形式的批评写作如何塑造艺术知识的生产与流通，以及批评家如何在学术、策展、机构与数字等语境中协商其权威。最终，研究考察中国艺术批评的理论话语、话语权力与制度结构如何在现代中国被协商与重建。',
-          },
-        ],
-      },
-      {
-        text: {
-          en: 'Jia, J., & Liu, X. (2026). Reconfiguring Science Communication in the Age of Generative AI: Production Trends and Changing Dynamics of Short-Form Science Videos. In M. Fu & Y. Zhou (Eds.), Visualizing Science: Theoretical Innovation and Paradigm Shifts in Science Communication. Beijing: Communication University of China Press.',
-          zh: 'Jia, J., & Liu, X.（2026）。生成式人工智能时代的科学传播重构：短视频科学视频的生产趋势与动态变化。载 M. Fu、Y. Zhou（编）《可视化科学：科学传播的理论创新与范式转变》。北京：中国传媒大学出版社。',
-        },
-        venue: { en: 'Visualizing Science: Theoretical Innovation and Paradigm Shifts in Science Communication, CUC Press', zh: '《可视化科学：科学传播的理论创新与范式转变》，中国传媒大学出版社' },
-        abstract: [
-          {
-            en: 'This chapter examines how generative AI is reshaping the production ecosystem of short-form science communication, focusing on the tensions between technological empowerment and human creative agency. While AI tools lower production barriers, improve efficiency and expand creative possibilities, they also raise concerns about content homogenization, scientific accuracy, authorship and the diminishing role of human judgment.',
-            zh: '本章考察生成式人工智能如何重塑短视频科学传播的生产生态，聚焦技术赋能与人的创作能动性之间的张力。人工智能工具虽降低了生产门槛、提升了效率并拓展了创作可能，却也引发了对内容同质化、科学准确性、著作归属以及人的判断力被削弱等问题的担忧。',
-          },
-          {
-            en: 'The chapter explores how its integration reshapes creative workflows, platform dynamics and the relationship between human creators and intelligent systems. It asks a central question: as scientific content becomes increasingly co-produced by humans and AI, how can creators retain control over knowledge selection, narrative interpretation and scientific accountability? Ultimately, it argues for a human-centred approach to AI-assisted science communication that balances technological innovation with creative autonomy, epistemic responsibility and public trust.',
-            zh: '本章探讨人工智能的引入如何重塑创作流程、平台动力，以及人类创作者与智能系统之间的关系。文章提出一个核心问题：当科学内容日益由人与人工智能共同生产时，创作者如何保持对知识选择、叙事阐释与科学责任的掌控？最终，文章主张一种以人为中心的人工智能辅助科学传播路径，在技术创新与创作自主、认知责任及公众信任之间取得平衡。',
-          },
-        ],
-      },
-      {
-        text: {
-          en: 'Co-author, Research Report on Media Convergence and Narrative Innovation in Major Cultural Events (2026). The report was adopted as a policy brief by national-level regulatory authorities, with its findings receiving recognition at the ministerial level.',
-          zh: '合著，《重大文化活动中媒体融合与叙事创新研究报告》（2026）。该报告被国家主管部门采纳为政策简报，其研究发现获得部级层面认可。',
-        },
-        venue: { en: 'Research report adopted as a national policy brief', zh: '被采纳为国家政策简报的研究报告' },
-        note: { en: '2026', zh: '2026' },
-      },
-    ],
-  },
-  {
     key: 'conferences',
     label: { en: 'Conferences & Academic Activities', zh: '会议与学术活动' },
     items: [],
@@ -1214,6 +1117,103 @@ export const PUBLICATIONS: PublicationGroup[] = [
         },
       ],
     },
+  },
+  {
+    key: 'journal',
+    label: { en: 'Journal Articles', zh: '期刊论文' },
+    items: [
+      {
+        text: {
+          en: 'Liu, X. (Forthcoming). Beyond Film Preservation: Digital Approaches to Safeguarding China’s Film Heritage Systems. Journal of Northwest University (Natural Science Edition).',
+          zh: 'Liu, X.（待刊）。超越电影保护：中国电影遗产体系数字化守护路径。《西北大学学报（自然科学版）》。',
+        },
+        venue: { en: 'Journal of Northwest University (Natural Science Edition)', zh: '《西北大学学报（自然科学版）》' },
+        note: { en: 'CSCD Core · WJCI Q2 · Forthcoming', zh: 'CSCD 核心库 · WJCI Q2 · 待刊' },
+        tooltip: CSCD_NOTE,
+        abstract: [
+          {
+            en: 'Chinese film heritage is embodied not only in film texts but also in technical equipment, production processes, industrial spaces and the practical knowledge of film workers. However, these resources are distributed across film archives, museums, former film studios and private collections, with considerable differences in their classification, metadata description and digital organization. While the digitization of individual objects preserves their physical appearance and basic information, it often fails to capture the historical relationships between them, leaving the technological systems underlying film production, circulation and exhibition inadequately documented and interpreted.',
+            zh: '中国电影遗产不仅存在于影片文本之中，也存在于技术设备、制作工艺、工业空间以及电影从业者的实践知识之中。然而，这些资源分散于电影档案馆、博物馆、旧电影制片厂与私人收藏，其分类方式、元数据描述与数字组织存在较大差异。对单个对象的数字化虽保存了其外观与基本信息，却往往难以呈现对象之间的历史关联，使支撑电影生产、流通与放映的技术体系得不到充分的记录与阐释。',
+          },
+          {
+            en: 'To address this issue, this study proposes a Technical System Preservation (TSP) framework based on a survey of 42 film heritage preservation and exhibition sites in China. It conceptualizes film heritage through four interconnected dimensions: hardware, production processes, spatial environments and technical knowledge. It further explores the application of heterogeneous metadata integration, 3D modelling, GIS-based spatial mapping and knowledge graphs to the relational preservation of film heritage. A prototype platform, Film Geo Atlas, is developed to preliminarily examine approaches to the structured organization, spatial representation and semantic linkage of diverse heritage resources.',
+            zh: '为解决这一问题，本研究基于对中国 42 处电影遗产保存与展示场所的调查，提出“技术体系保护”（TSP）框架。该框架从硬件、制作工艺、空间环境与技术知识四个相互关联的维度来界定电影遗产，并进一步探讨异构元数据整合、三维建模、基于 GIS 的空间制图与知识图谱在电影遗产关联性保存中的应用。研究开发了原型平台 Film Geo Atlas，初步检验对多元遗产资源进行结构化组织、空间呈现与语义关联的方法。',
+          },
+        ],
+      },
+      {
+        text: {
+          en: 'Cheng, Y., & Liu, X. (Forthcoming). Constructing Cultural Identity in Contemporary Chinese Documentaries: Narrative Strategies and Semiotic Practices. China Television.',
+          zh: 'Cheng, Y., & Liu, X.（待刊）。中国当代纪录片中的文化身份建构：叙事策略与符号实践。《中国电视》。',
+        },
+        venue: { en: 'China Television', zh: '《中国电视》' },
+        note: { en: 'CSSCI · Invited Article · Expected early 2027', zh: 'CSSCI · 邀约稿件 · 预计 2027 年初' },
+        tooltip: CSSCI_NOTE,
+      },
+      {
+        text: {
+          en: 'Cheng, Y., & Liu, X. (2026). Documentary Films as a Medium of Cross-Cultural Communication: The Representation and Circulation of Traditional Chinese Culture. Chinese Editors Journal, (3), 11–17.',
+          zh: 'Cheng, Y., & Liu, X.（2026）。纪录片作为跨文化传播媒介：中国传统文化的再现与流通。《中国编辑》，(3)，11–17。',
+        },
+        venue: { en: 'Chinese Editors Journal, (3), 11–17', zh: '《中国编辑》，(3)，11–17' },
+        note: { en: 'CSSCI', zh: 'CSSCI' },
+        tooltip: CSSCI_NOTE,
+        abstract: [
+          {
+            en: 'This article examines how documentaries construct and translate representations of traditional Chinese culture for international audiences. Through selected case studies, it explores how filmmakers select and frame cultural symbols, whose perspectives shape these representations, and how cultural meanings shift across different cultural contexts.',
+            zh: '本文考察纪录片如何为国际受众建构并转译中国传统文化的再现。通过选取的案例，文章探讨电影创作者如何选择与框定文化符号、谁的视角塑造了这些再现，以及文化意义如何在不同的文化语境中发生迁移。',
+          },
+          {
+            en: 'It further investigates how digital technologies, distribution platforms and cultural industries shape the visibility and circulation of traditional culture. Particular attention is paid to the tensions between cultural specificity and international intelligibility, asking whether cross-cultural communication facilitates mutual understanding or risks producing cultural simplification, stereotypes and spectacle.',
+            zh: '文章进一步探讨数字技术、发行平台与文化工业如何塑造传统文化的可见度与流通。研究特别关注文化特殊性与国际可理解性之间的张力，追问跨文化传播是在促进相互理解，还是可能带来文化简化、刻板印象与奇观化。',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    key: 'chapters',
+    label: { en: 'Book Chapters & Research Reports', zh: '书章与研究报告' },
+    items: [
+      {
+        text: {
+          en: 'Jia, J., & Liu, X. (Forthcoming). Key Issues in the History of Modern and Contemporary Chinese Art Criticism. In J. Yang (Ed.), A History of Modern and Contemporary Chinese Art Criticism (1840–2025). Beijing: Communication University of China Press.',
+          zh: 'Jia, J., & Liu, X.（待出）。中国近现代艺术批评史的若干关键问题。载 J. Yang（编）《中国近现代艺术批评史（1840–2025）》。北京：中国传媒大学出版社。',
+        },
+        venue: { en: 'A History of Modern and Contemporary Chinese Art Criticism (1840–2025), CUC Press', zh: '《中国近现代艺术批评史（1840–2025）》，中国传媒大学出版社' },
+        abstract: [
+          {
+            en: 'This study examines the historical development of Chinese art criticism through three interconnected dimensions: the evolution of critical concepts, the transformation of critical genres and media, and the changing identities of art critics. It investigates how traditional Chinese aesthetic concepts, such as qi yun (spirit resonance), yi jing (artistic conception), and bi mo (brushwork and ink), have been reinterpreted in modern art criticism, alongside the introduction and localization of Western theories. It further explores how different forms of critical writing shape the production and circulation of artistic knowledge, and how critics negotiate their authority across academic, curatorial, institutional and digital contexts. Ultimately, the study examines how the theoretical language, discursive power and institutional structures of Chinese art criticism have been negotiated and reconstructed in modern China.',
+            zh: '本研究从三个相互关联的维度考察中国艺术批评的历史发展：批评观念的演变、批评文体与媒介的转变，以及批评家身份的变迁。研究探讨气韵、意境、笔墨等中国传统美学概念如何在现代艺术批评中被重新阐释，以及西方理论的引入与本土化过程。文章进一步分析不同形式的批评写作如何塑造艺术知识的生产与流通，以及批评家如何在学术、策展、机构与数字等语境中协商其权威。最终，研究考察中国艺术批评的理论话语、话语权力与制度结构如何在现代中国被协商与重建。',
+          },
+        ],
+      },
+      {
+        text: {
+          en: 'Jia, J., & Liu, X. (2026). Reconfiguring Science Communication in the Age of Generative AI: Production Trends and Changing Dynamics of Short-Form Science Videos. In M. Fu & Y. Zhou (Eds.), Visualizing Science: Theoretical Innovation and Paradigm Shifts in Science Communication. Beijing: Communication University of China Press.',
+          zh: 'Jia, J., & Liu, X.（2026）。生成式人工智能时代的科学传播重构：短视频科学视频的生产趋势与动态变化。载 M. Fu、Y. Zhou（编）《可视化科学：科学传播的理论创新与范式转变》。北京：中国传媒大学出版社。',
+        },
+        venue: { en: 'Visualizing Science: Theoretical Innovation and Paradigm Shifts in Science Communication, CUC Press', zh: '《可视化科学：科学传播的理论创新与范式转变》，中国传媒大学出版社' },
+        abstract: [
+          {
+            en: 'This chapter examines how generative AI is reshaping the production ecosystem of short-form science communication, focusing on the tensions between technological empowerment and human creative agency. While AI tools lower production barriers, improve efficiency and expand creative possibilities, they also raise concerns about content homogenization, scientific accuracy, authorship and the diminishing role of human judgment.',
+            zh: '本章考察生成式人工智能如何重塑短视频科学传播的生产生态，聚焦技术赋能与人的创作能动性之间的张力。人工智能工具虽降低了生产门槛、提升了效率并拓展了创作可能，却也引发了对内容同质化、科学准确性、著作归属以及人的判断力被削弱等问题的担忧。',
+          },
+          {
+            en: 'The chapter explores how its integration reshapes creative workflows, platform dynamics and the relationship between human creators and intelligent systems. It asks a central question: as scientific content becomes increasingly co-produced by humans and AI, how can creators retain control over knowledge selection, narrative interpretation and scientific accountability? Ultimately, it argues for a human-centred approach to AI-assisted science communication that balances technological innovation with creative autonomy, epistemic responsibility and public trust.',
+            zh: '本章探讨人工智能的引入如何重塑创作流程、平台动力，以及人类创作者与智能系统之间的关系。文章提出一个核心问题：当科学内容日益由人与人工智能共同生产时，创作者如何保持对知识选择、叙事阐释与科学责任的掌控？最终，文章主张一种以人为中心的人工智能辅助科学传播路径，在技术创新与创作自主、认知责任及公众信任之间取得平衡。',
+          },
+        ],
+      },
+      {
+        text: {
+          en: 'Co-author, Research Report on Media Convergence and Narrative Innovation in Major Cultural Events (2026). The report was adopted as a policy brief by national-level regulatory authorities, with its findings receiving recognition at the ministerial level.',
+          zh: '合著，《重大文化活动中媒体融合与叙事创新研究报告》（2026）。该报告被国家主管部门采纳为政策简报，其研究发现获得部级层面认可。',
+        },
+        venue: { en: 'Research report adopted as a national policy brief', zh: '被采纳为国家政策简报的研究报告' },
+        note: { en: '2026', zh: '2026' },
+      },
+    ],
   },
   {
     key: 'criticism',

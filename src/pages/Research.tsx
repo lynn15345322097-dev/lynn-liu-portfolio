@@ -152,7 +152,7 @@ export function Research() {
                     {group.papers ? (
                       <div className="conf">
                         <h4 className="conf__heading">
-                          {pick({ en: 'Selected Conference Contributions', zh: '代表性会议论文' })}
+                          {pick({ en: 'Selected Conference Presentations', zh: '代表性会议论文' })}
                         </h4>
                         <div className="conf__list">
                           {group.papers.map((paper) => (
