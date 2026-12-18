@@ -610,6 +610,8 @@ export interface CuratorialProject {
   summary: Bi
   /** Detail paragraphs, in order (Curatorial page renders these). */
   body: Bi[]
+  /** Optional external links (e.g. the introduction video). */
+  links?: { label: Bi; href: string }[]
   imageLabel: Bi
   /** Optional real image, e.g. '/images/yuanhe-rice-museum.jpg'. */
   image?: string
@@ -663,6 +665,12 @@ export const CURATORIAL_PROJECTS: CuratorialProject[] = [
       {
         en: 'An AI-assisted mini-program prototype helping families document memories, organise everyday objects and curate digital exhibitions.',
         zh: '一款 AI 辅助的小程序原型，帮助家庭记录记忆、整理日常物件并策划数字展览。',
+      },
+    ],
+    links: [
+      {
+        label: { en: 'Watch the introduction video on YouTube', zh: '在 YouTube 观看项目介绍视频' },
+        href: 'https://youtu.be/zEsE31KfvF4',
       },
     ],
     imageLabel: { en: 'Family museum mini-program prototype', zh: '家庭博物馆小程序原型' },
@@ -1095,10 +1103,6 @@ export const PUBLICATIONS: PublicationGroup[] = [
       {
         name: { en: 'Beijing International Film Festival Young Scholars Forum', zh: '北京国际电影节青年学者论坛' },
         date: { en: 'April 2026', zh: '2026 年 4 月' },
-        photo: {
-          src: '/images/conferences/beijing-film-festival-2026.jpg',
-          caption: { en: 'Forum presentation · April 2026', zh: '论坛发言现场 · 2026 年 4 月' },
-        },
         paperTitle: {
           en: 'Ontological Nostalgia in the Digital Age: Rethinking Cinema through the Film Museum',
           zh: '数字时代的本体论乡愁：通过电影博物馆重新思考电影',

@@ -236,6 +236,10 @@ export function Research() {
             <SectionHeading kicker={pick({ en: 'Projects', zh: '项目' })} title={pick(UI.researchProjects)} />
           </Reveal>
 
+          <Reveal>
+            <h3 className="projects-subhead">{pick({ en: 'Main Projects', zh: '主要项目' })}</h3>
+          </Reveal>
+
           <div className="grid-2">
             {featuredProjects.map((project) => (
               <Reveal key={project.slug}>

@@ -48,6 +48,21 @@ export function Curatorial() {
                     </p>
                   ))}
                 </div>
+                {project.links && project.links.length > 0 ? (
+                  <div className="pub__links">
+                    {project.links.map((link) => (
+                      <a
+                        key={link.href}
+                        className="pub__link"
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {pick(link.label)} ↗
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
               </div>
             )
 
