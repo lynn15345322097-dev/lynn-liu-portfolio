@@ -379,8 +379,14 @@ export const WORKS: Work[] = [
         zh: '使用 TouchDesigner 开发基于手势的交互，探索交互技术如何增强视听遗产的阐释与观众参与。',
       },
     ],
+    links: [
+      {
+        label: { en: 'Watch on YouTube', zh: '在 YouTube 观看作品' },
+        href: 'https://youtu.be/1NYGr7_zH68',
+      },
+    ],
     imageLabel: { en: 'Illuminations (interactive installation)', zh: '《照见》（交互装置）' },
-    // image: '/images/illuminations.jpg',
+    image: '/images/illuminations.jpg',
   },
   {
     slug: 'seven-tian-heritage-luoyang',
