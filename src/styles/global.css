@@ -1,0 +1,1939 @@
+@import './design-tokens.css';
+
+/* ============================================================
+   Base
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-weight: var(--font-weight-body);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--color-feature-blue);
+  text-decoration-thickness: 2px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin: 0;
+}
+
+/* Focus visibility — deep blue ring for contrast on light grounds */
+:focus-visible {
+  outline: 3px solid var(--color-feature-blue);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-primary-tint);
+  color: var(--color-ink);
+}
+
+/* ============================================================
+   Layout primitives
+   ============================================================ */
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-left: var(--spacing-md);
+  padding-right: var(--spacing-md);
+}
+
+.container--narrow {
+  max-width: 860px;
+}
+
+.section {
+  padding-top: var(--spacing-section);
+  padding-bottom: var(--spacing-section);
+  border-bottom: var(--border-thin);
+}
+
+.section--tight {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xl);
+}
+
+/* Color bands — Flowmingo alternates white and white-smoke, fenced by rules */
+.band-subtle {
+  background: var(--color-surface-subtle);
+  border-top: var(--border-thin);
+}
+
+.band-soft {
+  background: var(--color-surface-soft);
+}
+
+/* ============================================================
+   In-page section links (Research Philosophy hero)
+   ============================================================ */
+.page-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-lg);
+}
+
+.page-sections__link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 18px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-canvas);
+  font-family: var(--font-button);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.page-sections__link:hover {
+  background: var(--color-primary-tint);
+  color: var(--color-ink);
+}
+
+/* ============================================================
+   Essay — Research Philosophy page. Epigraph, opening lines,
+   and four numbered parts in a narrow reading column.
+   ============================================================ */
+.epigraph {
+  margin: 0 0 var(--spacing-xxl);
+  padding: var(--spacing-lg) var(--spacing-xl);
+  border-left: 6px solid var(--color-ink);
+  background: var(--color-surface-subtle);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.epigraph__quote {
+  margin: 0;
+}
+
+.epigraph__quote p {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.epigraph__source {
+  margin-top: var(--spacing-sm);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.essay__opening {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-xxl);
+}
+
+.essay__lead {
+  font-family: var(--font-display);
+  font-size: var(--text-heading-3);
+  line-height: var(--leading-heading-3);
+  font-weight: var(--font-weight-heading-3);
+  color: var(--color-ink);
+}
+
+.essay__part {
+  margin-top: var(--spacing-xxl);
+}
+
+.essay__heading {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+  margin: 0 0 var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: var(--border-thin);
+  font-family: var(--font-display);
+  font-size: var(--text-heading-2);
+  line-height: var(--leading-heading-2);
+  font-weight: var(--font-weight-heading-2);
+  color: var(--color-ink);
+}
+
+.essay__num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-sun);
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.essay__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.essay__body p {
+  font-size: var(--text-body);
+  line-height: 1.7;
+  color: var(--color-ink);
+}
+
+.essay__closing {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-lg) var(--spacing-xl);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-soft);
+}
+
+.essay__closing p {
+  font-family: var(--font-display);
+  font-size: var(--text-teaser);
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.essay__closing p + p {
+  margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+  .epigraph { padding: var(--spacing-md) var(--spacing-lg); }
+  .epigraph__quote p { font-size: var(--text-teaser); }
+  .essay__heading { font-size: var(--text-heading-3); }
+  .essay__num { width: 34px; height: 34px; }
+  .essay__closing { padding: var(--spacing-md); }
+}
+
+/* ============================================================
+   Poem — Research Philosophy page. Bilingual card: Chinese
+   original + English translation, both shown.
+   ============================================================ */
+.poem {
+  padding: var(--spacing-xl);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-soft);
+}
+
+.poem__title {
+  font-family: var(--font-display);
+  font-size: var(--text-heading-3);
+  line-height: var(--leading-heading-3);
+  font-weight: var(--font-weight-heading-3);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.poem__title-en {
+  margin: var(--spacing-lg) 0 0;
+  padding-top: var(--spacing-lg);
+  border-top: var(--border-thin);
+  font-family: var(--font-display);
+  font-size: var(--text-heading-3);
+  line-height: var(--leading-heading-3);
+  font-weight: var(--font-weight-heading-3);
+  color: var(--color-ink);
+}
+
+.poem__byline {
+  margin-top: 4px;
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.poem__byline--italic {
+  font-style: italic;
+}
+
+.poem__stanzas {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: var(--border-thin);
+}
+
+.poem__line {
+  margin: 0;
+}
+
+.poem__line--zh {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  line-height: 1.7;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+}
+
+.poem__line--en {
+  font-size: var(--text-teaser);
+  line-height: var(--leading-teaser);
+  color: var(--color-ink-muted);
+}
+
+/* ============================================================
+   Beyond the Frame — three photographs, each followed by the
+   author's reading of it.
+   ============================================================ */
+.poem-photo {
+  max-width: 100%;
+}
+
+.poem-photo .figure {
+  aspect-ratio: 16 / 9;
+}
+
+/* Real photographs keep their own proportions instead of being cropped. */
+.poem-photo .figure:has(img) {
+  aspect-ratio: auto;
+}
+
+.poem-photo .figure:has(img) img {
+  display: block;
+  height: auto;
+}
+
+.poem-photo__text {
+  margin-top: var(--spacing-md);
+}
+
+.poem-photo__title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+  font-family: var(--font-display);
+  font-size: var(--text-heading-4);
+  line-height: var(--leading-heading-4);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.poem-photo__num {
+  flex: none;
+  font-family: var(--font-button);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  color: var(--color-feature-blue);
+  letter-spacing: 0.04em;
+}
+
+.poem-photo__caption {
+  margin-top: 6px;
+  max-width: 70ch;
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+}
+
+.poem-photo__coda {
+  margin-top: var(--spacing-xl);
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+/* ============================================================
+   Reflection — the closing statement under Beyond the Frame.
+   ============================================================ */
+.reflection__lead {
+  margin: 0 0 var(--spacing-xl);
+  font-family: var(--font-display);
+  font-size: var(--text-heading-3);
+  line-height: var(--leading-heading-3);
+  font-weight: var(--font-weight-heading-3);
+  color: var(--color-ink);
+}
+
+.reflection__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 70ch;
+}
+
+.reflection__body p {
+  font-size: var(--text-body);
+  line-height: 1.7;
+  color: var(--color-ink);
+}
+
+.reflection__closing {
+  margin-top: var(--spacing-xl);
+  font-family: var(--font-display);
+  font-size: var(--text-heading-4);
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--color-feature-blue);
+}
+
+@media (max-width: 768px) {
+  .poem { padding: var(--spacing-lg); }
+  .poem__line--zh { font-size: var(--text-teaser); }
+  .poem__title,
+  .poem__title-en { font-size: var(--text-heading-4); }
+  .reflection__lead { font-size: var(--text-heading-4); }
+}
+
+/* Hero band — pale blue panel (Academic Blue palette) */
+.band-sky {
+  background: var(--color-sky);
+  border-top: var(--border);
+  border-bottom: var(--border);
+}
+
+/* Yellow accent band */
+.band-sun {
+  background: var(--color-sun);
+  border-top: var(--border);
+  border-bottom: var(--border);
+}
+
+/* 12-column grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--spacing-md);
+}
+
+.col-span-4 { grid-column: span 4; }
+.col-span-6 { grid-column: span 6; }
+.col-span-8 { grid-column: span 8; }
+.col-span-12 { grid-column: span 12; }
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--spacing-xxl);
+  align-items: center;
+}
+
+/* Top-aligned split: long text columns line up with the image's top edge. */
+.split--top {
+  align-items: start;
+}
+
+/* About Me: a long introduction needs a wider text column and a narrower,
+   sticky portrait so the two sides stay visually balanced while reading. */
+.split--about {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.split__aside {
+  position: sticky;
+  top: calc(var(--topbar-height) + var(--spacing-lg));
+}
+
+/* ============================================================
+   Typography helpers
+   ============================================================ */
+.serif {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-display);
+}
+
+/* Display set in the rounded display face, sentence case — Flowmingo headline voice */
+.display {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+  font-weight: var(--font-weight-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-ink);
+}
+
+.page-title {
+  font-family: var(--font-heading-1);
+  font-size: var(--text-heading-1);
+  line-height: var(--leading-heading-1);
+  font-weight: var(--font-weight-heading-1);
+  letter-spacing: var(--tracking-heading-1);
+  color: var(--color-ink);
+}
+
+.section-title {
+  font-family: var(--font-heading-2);
+  font-size: var(--text-heading-2);
+  line-height: var(--leading-heading-2);
+  font-weight: var(--font-weight-heading-2);
+  letter-spacing: var(--tracking-heading-2);
+  color: var(--color-ink);
+}
+
+.section-subtitle {
+  font-size: var(--text-heading-3);
+  line-height: var(--leading-heading-3);
+  font-weight: var(--font-weight-heading-3);
+  letter-spacing: var(--tracking-heading-3);
+  color: var(--color-ink);
+}
+
+.lead {
+  font-size: var(--text-lead);
+  line-height: var(--leading-lead);
+  font-weight: var(--font-weight-lead);
+  color: var(--color-ink-muted);
+}
+
+.teaser {
+  font-size: var(--text-teaser);
+  line-height: var(--leading-teaser);
+  font-weight: var(--font-weight-teaser);
+  color: var(--color-ink-muted);
+}
+
+.caption {
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  font-weight: var(--font-weight-caption);
+  color: var(--color-ink-muted);
+}
+
+/* Section label — a small pill tag, like Flowmingo's boxed level labels */
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-canvas);
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--color-ink);
+}
+
+.muted { color: var(--color-ink-muted); }
+
+.text-block > * + * {
+  margin-top: var(--spacing-sm);
+}
+
+/* ============================================================
+   Buttons — thick outline, grey fill, pill shape, blue hover
+   ============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  height: 48px;
+  padding: 0 24px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-secondary-tint);
+  color: var(--color-ink);
+  font-family: var(--font-button);
+  font-size: var(--text-button);
+  line-height: var(--leading-button);
+  font-weight: var(--font-weight-button);
+  letter-spacing: var(--tracking-button);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  text-decoration: none;
+  color: var(--color-ink);
+  background: var(--color-primary-tint);
+}
+
+.btn:active {
+  transform: translate(1px, 2px);
+}
+
+/* Primary: black fill, white label; hover flips to sky blue */
+.btn--primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.btn--primary:hover {
+  background: var(--color-primary-tint);
+  color: var(--color-ink);
+}
+
+/* Secondary: white fill with black outline; hover flips to grey */
+.btn--secondary {
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
+}
+
+.btn--secondary:hover {
+  background: var(--color-secondary-tint);
+}
+
+.btn--on-photo {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-on-primary);
+}
+
+.btn--on-photo:hover {
+  background: var(--color-sun);
+  color: var(--color-ink);
+  border-color: var(--color-ink);
+}
+
+.btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.btn--ghost:hover {
+  background: transparent;
+  color: var(--color-feature-blue);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* ============================================================
+   App shell (offsets the fixed top bar)
+   ============================================================ */
+.app-main {
+  padding-top: var(--topbar-height);
+}
+
+/* ============================================================
+   Top bar — white ground, black bottom rule, winsome display links
+   ============================================================ */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--color-nav-surface);
+  color: var(--color-nav-text);
+  border-bottom: var(--border);
+}
+
+.topbar__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  height: var(--topbar-height);
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--color-ink);
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.wordmark::after {
+  content: '.';
+  color: var(--color-primary-tint);
+}
+
+.wordmark:hover {
+  text-decoration: none;
+  color: var(--color-ink);
+}
+
+.topbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-nav-link);
+  font-size: var(--text-nav-link);
+  line-height: var(--leading-nav-link);
+  font-weight: var(--font-weight-nav-link);
+  letter-spacing: var(--tracking-nav-link);
+  text-decoration: none;
+  color: var(--color-nav-text);
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  text-decoration: none;
+  color: var(--color-ink);
+  background: var(--color-secondary-tint);
+}
+
+/* Active = a filled silver pill, per Flowmingo's current-page nav block */
+.nav-link--active {
+  color: var(--color-ink);
+  background: var(--color-nav-active);
+}
+
+.nav-link--active:hover {
+  color: var(--color-ink);
+  background: var(--color-nav-active);
+}
+
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 18px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
+  font-family: var(--font-button);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lang-toggle:hover {
+  background: var(--color-primary-tint);
+}
+
+.nav-toggler {
+  display: none;
+  height: 44px;
+  width: 44px;
+  padding: 0;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-soft);
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  align-items: center;
+}
+
+.nav-toggler span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: var(--color-ink);
+}
+
+/* Mobile menu */
+.mobile-menu {
+  display: none;
+  background: var(--color-canvas);
+  border-top: var(--border);
+  padding: var(--spacing-xs) var(--spacing-sm) var(--spacing-sm);
+}
+
+.mobile-menu--open {
+  display: block;
+}
+
+.mobile-menu .nav-link {
+  display: flex;
+  width: 100%;
+  height: 48px;
+}
+
+/* ============================================================
+   Footer — white ground, black rule, friendly centered row
+   ============================================================ */
+.footer {
+  background: var(--color-footer-blue);
+  color: var(--color-ink);
+  padding: var(--spacing-xl) 0 var(--spacing-lg);
+  border-top: var(--border);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--spacing-lg);
+}
+
+.footer__brand {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+}
+
+.footer__brand::after {
+  content: '.';
+  color: var(--color-primary-tint);
+}
+
+.footer__tagline {
+  font-size: var(--text-footer-link);
+  line-height: var(--leading-footer-link);
+  color: var(--color-ink-muted);
+  margin-top: var(--spacing-xs);
+  max-width: 36ch;
+}
+
+.footer__col-heading {
+  font-family: var(--font-footer-heading);
+  font-size: var(--text-footer-heading);
+  line-height: var(--leading-footer-heading);
+  font-weight: var(--font-weight-footer-heading);
+  letter-spacing: var(--tracking-footer-heading);
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__links a {
+  font-size: var(--text-footer-link);
+  line-height: var(--leading-footer-link);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.footer__links a:hover {
+  color: var(--color-feature-blue);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.footer__bottom {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-sm);
+  border-top: var(--border-thin);
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+/* ============================================================
+   Hero — pale-blue panel, big rounded display
+   ============================================================ */
+.hero-band {
+  background: var(--color-sky);
+  padding: var(--spacing-xxl) 0;
+  border-bottom: var(--border);
+}
+
+.hero-band__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--spacing-xxl);
+  align-items: center;
+}
+
+.hero-band__roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: var(--spacing-md) 0;
+}
+
+.hero-band__roles span {
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  line-height: 1;
+  font-weight: 600;
+  color: var(--color-ink);
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  padding: 7px 14px;
+  background: var(--color-canvas);
+}
+
+.hero-band__roles span + span::before {
+  content: none;
+}
+
+.hero-band__desc {
+  max-width: 46ch;
+  margin-top: var(--spacing-sm);
+}
+
+/* Pale-blue ground has less headroom for grey — keep hero lead ink-dark */
+.hero-band .lead,
+.hero-band .teaser,
+.hero-band .caption {
+  color: var(--color-ink);
+}
+
+.hero-band__cta {
+  margin-top: var(--spacing-md);
+}
+
+/* ============================================================
+   Figures / placeholder imagery — browser frames, thick outline
+   ============================================================ */
+.figure {
+  position: relative;
+  overflow: hidden;
+  border: var(--border);
+  border-radius: var(--radius-md);
+  background: var(--color-canvas);
+}
+
+.figure--ratio {
+  aspect-ratio: 4 / 3;
+}
+
+.figure--ratio-wide {
+  aspect-ratio: 16 / 10;
+}
+
+.figure--ratio-portrait {
+  aspect-ratio: 2 / 3;
+}
+
+.figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.figure--zoomable {
+  cursor: zoom-in;
+}
+
+.figure--zoomable:hover img {
+  transform: scale(1.04);
+}
+
+/* Placeholder: soft blue check so empty slots read as obvious, swappable */
+.figure__placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  text-align: center;
+  padding: var(--spacing-md);
+  color: var(--color-ink);
+  background-color: var(--color-sky-pale);
+  background-image:
+    linear-gradient(45deg, var(--color-sky) 25%, transparent 25%, transparent 75%, var(--color-sky) 75%),
+    linear-gradient(45deg, var(--color-sky) 25%, transparent 25%, transparent 75%, var(--color-sky) 75%);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+.figure__placeholder .glyph {
+  font-size: 30px;
+  line-height: 1;
+  color: var(--color-ink);
+}
+
+.figure__placeholder .label {
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  background: var(--color-canvas);
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  padding: 5px 12px;
+}
+
+.figure__caption {
+  margin-top: var(--spacing-xs);
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  color: var(--color-ink-muted);
+}
+
+/* ============================================================
+   Cards — browser-window frame, thick outline, stacked paper shadow
+   ============================================================ */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-canvas);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-card);
+  transform: translate(-2px, -2px);
+}
+
+/* Browser-window frame: silver bar with three traffic-light dots.
+   Applies to the preview link (home cards) and the bare figure (list cards). */
+.card__preview,
+.card > figure {
+  position: relative;
+  border-bottom: var(--border);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--color-silver);
+  margin: 0;
+}
+
+.card__preview::before,
+.card > figure::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 26px;
+  z-index: 2;
+  background: var(--color-silver);
+  border-bottom: var(--border);
+}
+
+.card__preview::after,
+.card > figure::after {
+  content: '';
+  position: absolute;
+  top: 9px;
+  left: 12px;
+  z-index: 3;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-watermelon);
+  border: 1px solid var(--color-border);
+  box-shadow:
+    17px 0 0 -1px var(--color-sun),
+    17px 0 0 0 var(--color-border),
+    34px 0 0 -1px var(--color-garden),
+    34px 0 0 0 var(--color-border);
+  pointer-events: none;
+}
+
+/* The nested figure fills the frame edge to edge (no second border) */
+.card__preview .figure,
+.card > figure .figure {
+  position: absolute;
+  inset: 26px 0 0 0;
+  border: 0;
+  border-radius: 0;
+  aspect-ratio: auto;
+}
+
+.card__preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.card:hover .card__preview img {
+  transform: scale(1.04);
+}
+
+.card__body {
+  padding: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  flex: 1;
+}
+
+.card__title {
+  font-family: var(--font-card-title);
+  font-size: var(--text-card-title);
+  line-height: var(--leading-card-title);
+  font-weight: var(--font-weight-card-title);
+  letter-spacing: var(--tracking-card-title);
+  color: var(--color-ink);
+}
+
+.card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card__title a:hover {
+  color: var(--color-feature-blue);
+  text-decoration: none;
+}
+
+.card__teaser {
+  font-size: var(--text-teaser);
+  line-height: var(--leading-teaser);
+  font-weight: var(--font-weight-teaser);
+  color: var(--color-ink-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.card__meta .tag {
+  color: var(--color-ink);
+  font-weight: 600;
+  background: var(--color-secondary-tint);
+  border: var(--border-thin);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+}
+
+/* Base pill so tags read correctly outside a card (e.g. publication notes) */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-ink);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  line-height: 1.4;
+  background: var(--color-secondary-tint);
+  border: var(--border-thin);
+  border-radius: var(--radius-pill);
+  padding: 3px 11px;
+}
+
+/* Project role line (list cards) */
+.card__role {
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  font-weight: 700;
+  color: var(--color-feature-blue);
+}
+
+/* ============================================================
+   Feature / interest items — outlined panel with a yellow number pill
+   ============================================================ */
+.feature {
+  height: 100%;
+  padding: var(--spacing-lg);
+  background: var(--color-canvas);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.feature__disc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  height: 46px;
+  padding: 0 10px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-sun);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.feature__title {
+  font-size: var(--text-feature-title);
+  line-height: var(--leading-feature-title);
+  font-weight: var(--font-weight-feature-title);
+  letter-spacing: var(--tracking-feature-title);
+  color: var(--color-ink);
+}
+
+.feature__body {
+  margin-top: var(--spacing-xs);
+  font-size: var(--text-feature-body);
+  line-height: var(--leading-feature-body);
+  color: var(--color-ink-muted);
+}
+
+.feature__tags {
+  margin-top: var(--spacing-sm);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.feature__tags .tag {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink);
+  background: var(--color-sky-soft);
+  border: var(--border-thin);
+  border-radius: var(--radius-pill);
+  padding: 4px 11px;
+}
+
+/* ============================================================
+   Hairlines & rows
+   ============================================================ */
+.hairline {
+  border: 0;
+  border-top: var(--border-thin);
+  margin: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px var(--spacing-sm);
+  padding: 16px 20px;
+  border: var(--border);
+  background: var(--color-canvas);
+  overflow-wrap: anywhere;
+}
+
+.row--lead {
+  padding: 20px;
+}
+
+.row + .row {
+  margin-top: -3px;
+}
+
+.row__label {
+  font-size: var(--text-teaser);
+  line-height: var(--leading-teaser);
+  font-weight: 700;
+  color: var(--color-ink);
+  min-width: 0;
+}
+
+.row__meta {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  white-space: normal;
+}
+
+/* Stacked detail rows (project metadata) */
+.detail-rows {
+  margin-top: var(--spacing-md);
+}
+
+/* ============================================================
+   Publications — grouped citation list with collapsible groups
+   ============================================================ */
+.pub-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.pub-toolbar__note {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.pub-toolbar__toggle {
+  height: 38px;
+  padding: 0 18px;
+  font-size: var(--text-caption);
+}
+
+.pub-group {
+  border-top: var(--border-thin);
+}
+
+.pub-group:last-child {
+  border-bottom: var(--border-thin);
+}
+
+.pub-group__toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+  padding: var(--spacing-md) 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: var(--text-heading-3);
+  line-height: var(--leading-heading-3);
+  font-weight: var(--font-weight-heading-3);
+  letter-spacing: var(--tracking-heading-3);
+  color: var(--color-ink);
+}
+
+.pub-group__toggle:hover {
+  color: var(--color-feature-blue);
+}
+
+.pub-group__label {
+  flex: 1 1 auto;
+}
+
+.pub-group__count {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 30px;
+  padding: 0 10px;
+  border: var(--border-thin);
+  border-radius: var(--radius-pill);
+  background: var(--color-secondary-tint);
+  font-family: var(--font-button);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-ink);
+}
+
+.pub-group__chevron {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
+  border-right: 3px solid currentColor;
+  border-bottom: 3px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+
+.pub-group__toggle[aria-expanded='true'] .pub-group__chevron {
+  transform: rotate(-135deg);
+}
+
+.pub-group__body {
+  padding-bottom: var(--spacing-lg);
+}
+
+.pub-list {
+  margin-top: 0;
+  border-top: var(--border-thin);
+}
+
+/* Conference sub-sections — titled papers, then other presentations */
+.conf {
+  margin-top: var(--spacing-xl);
+}
+
+.conf--secondary {
+  margin-top: var(--spacing-xxl);
+}
+
+.conf__heading {
+  font-family: var(--font-display);
+  font-size: var(--text-heading-4);
+  line-height: var(--leading-heading-4);
+  font-weight: var(--font-weight-heading-4);
+  color: var(--color-ink);
+  margin: 0 0 var(--spacing-sm);
+  padding-bottom: var(--spacing-xs);
+  border-bottom: var(--border);
+}
+
+.conf__list {
+  border-top: var(--border-thin);
+}
+
+.conf__item {
+  padding: var(--spacing-md) 0;
+  border-bottom: var(--border-thin);
+}
+
+.conf__name {
+  font-size: var(--text-heading-3);
+  line-height: 1.35;
+  font-weight: var(--font-weight-heading-3);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.conf__date {
+  margin-top: 2px;
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.conf__paper {
+  margin-top: var(--spacing-xs);
+  max-width: 88ch;
+  font-style: italic;
+  font-size: var(--text-body);
+  line-height: 1.5;
+  color: var(--color-ink);
+}
+
+.conf__acceptance {
+  margin-top: 6px;
+  max-width: 88ch;
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  font-weight: 600;
+  color: var(--color-feature-blue);
+}
+
+.conf__organiser {
+  margin-top: 6px;
+  max-width: 88ch;
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  color: var(--color-ink-muted);
+}
+
+/* Short group overview, shown between a group heading and its list */
+.pub-group__intro {
+  max-width: 88ch;
+  margin-top: var(--spacing-sm);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+}
+
+.pub-group__intro p + p {
+  margin-top: var(--spacing-sm);
+}
+
+.pub {
+  padding: var(--spacing-sm) 0;
+  border-bottom: var(--border-thin);
+}
+
+.pub__text {
+  font-size: var(--text-body);
+  line-height: 1.55;
+  color: var(--color-ink);
+  max-width: 88ch;
+  overflow-wrap: anywhere;
+}
+
+.pub__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px var(--spacing-sm);
+  margin-top: 6px;
+}
+
+.pub__venue {
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.pub__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+/* Outbound links (e.g. CNKI full text) */
+.pub__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-sm);
+}
+
+.pub__link {
+  color: var(--color-feature-blue);
+  font-weight: 700;
+}
+
+/* CSSCI / CSCD info tooltip — a small ⓘ after the note that reveals the explanation */
+.info-tip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+  background: var(--color-canvas);
+  cursor: help;
+  outline: none;
+}
+
+.info-tip__icon {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1;
+  color: var(--color-ink);
+}
+
+.info-tip__pop {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  transform: translateX(-50%);
+  width: min(340px, 78vw);
+  padding: 14px 16px;
+  background: var(--color-canvas);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
+  font-size: var(--text-caption);
+  line-height: 1.55;
+  font-weight: 500;
+  color: var(--color-ink);
+  text-align: left;
+  white-space: normal;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.12s ease, visibility 0.12s ease;
+  z-index: 40;
+  pointer-events: none;
+}
+
+.info-tip__pop strong {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.info-tip:hover .info-tip__pop,
+.info-tip:focus .info-tip__pop {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Expandable abstract — a native <details> toggle styled as a pill */
+.pub__more {
+  margin-top: var(--spacing-sm);
+}
+
+.pub__summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  cursor: pointer;
+  padding: 6px 14px;
+  font-family: var(--font-button);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.pub__summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub__summary::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+
+.pub__more[open] .pub__summary::before {
+  transform: rotate(45deg);
+}
+
+.pub__summary:hover {
+  background: var(--color-primary-tint);
+}
+
+.pub__summary:focus-visible {
+  outline: 3px solid var(--color-feature-blue);
+  outline-offset: 2px;
+}
+
+.pub__abstract {
+  max-width: 88ch;
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--color-secondary-tint);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+
+.pub__abstract p {
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+}
+
+.pub__abstract p + p {
+  margin-top: var(--spacing-sm);
+}
+
+/* ============================================================
+   Filter chips — pill tags
+   ============================================================ */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: var(--spacing-md) 0 var(--spacing-lg);
+}
+
+.filter-chip {
+  height: 40px;
+  padding: 0 18px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--color-canvas);
+  color: var(--color-ink-muted);
+  font-family: var(--font-button);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-chip:hover {
+  background: var(--color-primary-tint);
+  color: var(--color-ink);
+}
+
+.filter-chip--active {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+}
+
+.filter-chip--active:hover {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+/* ============================================================
+   Timeline (About / Academic highlights)
+   ============================================================ */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  border-top: var(--border);
+}
+
+.timeline__item {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm) 0;
+  border-bottom: var(--border-thin);
+}
+
+.timeline__date {
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.timeline__title {
+  font-size: var(--text-teaser);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.timeline__institution {
+  margin-top: 2px;
+  font-size: var(--text-feature-body);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.timeline__details {
+  margin: 6px 0 0;
+  padding-left: 1.1em;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  color: var(--color-ink-muted);
+}
+
+.timeline__details li::marker {
+  color: var(--color-ink-muted);
+}
+
+/* "Details" link out to the source page for a micro-credential */
+.timeline__link {
+  color: var(--color-feature-blue);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.timeline__desc {
+  margin-top: 2px;
+  font-size: var(--text-feature-body);
+  color: var(--color-ink-muted);
+}
+
+/* ============================================================
+   Stat block — outlined panel, rounded display number
+   ============================================================ */
+.stat {
+  text-align: left;
+  padding: var(--spacing-lg);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--color-canvas);
+  min-width: 0;
+}
+
+.stat__value {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+}
+
+.stat__label {
+  margin-top: var(--spacing-xs);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+/* ============================================================
+   Lightbox
+   ============================================================ */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(17, 17, 17, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 92vh;
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--color-canvas);
+}
+
+.lightbox__close {
+  position: absolute;
+  top: var(--spacing-md);
+  right: var(--spacing-md);
+  height: 48px;
+  width: 48px;
+  border-radius: var(--radius-pill);
+  border: var(--border);
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.lightbox__close:hover {
+  background: var(--color-primary-tint);
+}
+
+/* ============================================================
+   Reveal (scroll fade-in)
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  height: 100%;
+}
+
+.reveal--in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .figure--zoomable:hover img,
+  .card:hover .card__preview img {
+    transform: none;
+  }
+  .card:hover,
+  .btn:hover,
+  .btn:active {
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+/* ============================================================
+   Page transitions
+   ============================================================ */
+.page {
+  animation: page-in 0.3s ease;
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 1080px) {
+  /* Six nav items are too wide for mid-size viewports at full padding. */
+  .nav-link { padding: 0 10px; font-size: var(--text-caption); }
+  .topbar__inner { padding: 0 16px; gap: var(--spacing-xs); }
+  .wordmark { font-size: 22px; }
+}
+
+@media (max-width: 992px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; gap: var(--spacing-xl); }
+  .split--about { grid-template-columns: 1fr; gap: var(--spacing-lg); }
+  .split__aside { position: static; }
+  .hero-band__grid { grid-template-columns: 1fr; gap: var(--spacing-xl); }
+  .display { font-size: 52px; }
+  .page-title { font-size: 42px; }
+  .section-title { font-size: 34px; }
+}
+
+@media (max-width: 768px) {
+  .topbar__nav { display: none; }
+  .topbar__actions { margin-left: auto; }
+  .topbar__actions .lang-toggle { display: none; }
+  .nav-toggler { display: flex; }
+  .grid-3 { grid-template-columns: 1fr; }
+  .footer__grid { grid-template-columns: 1fr; }
+  .timeline__item { grid-template-columns: 1fr; gap: 4px; }
+  .section { padding-top: var(--spacing-xl); padding-bottom: var(--spacing-xl); }
+  .hero-band { padding: var(--spacing-xl) 0; }
+  .display { font-size: 38px; }
+  .page-title { font-size: 32px; }
+  .section-title { font-size: 28px; }
+}

@@ -1,0 +1,61 @@
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
+import { useLang, UI } from '../i18n'
+import { WORKS } from '../data/content'
+import { Reveal } from '../components/Reveal'
+import { PlaceholderFigure } from '../components/PlaceholderFigure'
+import { Lightbox } from '../components/Lightbox'
+
+interface Zoom {
+  src?: string
+  label: string
+}
+
+export function DigitalCreative() {
+  const { pick } = useLang()
+  const [zoom, setZoom] = useState<Zoom | null>(null)
+
+  return (
+    <div className="page">
+      <section className="hero-band" style={{ paddingBottom: 'var(--spacing-xl)' }}>
+        <div className="container">
+          <h1 className="page-title">{pick(UI.digitalTitle)}</h1>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="grid-3">
+            {WORKS.map((work) => (
+              <Reveal key={work.slug}>
+                <article className="card">
+                  <PlaceholderFigure
+                    label={pick(work.imageLabel)}
+                    src={work.image}
+                    zoomable
+                    onClick={() => setZoom({ src: work.image, label: pick(work.imageLabel) })}
+                  />
+                  <div className="card__body">
+                    <div className="card__meta">
+                      <span className="tag">{pick(work.programme)}</span>
+                    </div>
+                    <h3 className="card__title">
+                      <Link to={`/digital/${work.slug}`}>{pick(work.title)}</Link>
+                    </h3>
+                    <div className="card__role">
+                      {pick(work.role)} · {pick(work.date)}
+                      {work.award ? ` · ${pick(work.award)}` : ''}
+                    </div>
+                    <p className="card__teaser">{pick(work.summary)}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {zoom ? <Lightbox src={zoom.src} label={zoom.label} onClose={() => setZoom(null)} /> : null}
+    </div>
+  )
+}
