@@ -475,6 +475,35 @@ export interface CuratorialProject {
 
 export const CURATORIAL_PROJECTS: CuratorialProject[] = [
   {
+    slug: 'spirit-film',
+    title: {
+      en: 'SPIRIT Film (Campus Film Screening & Exchange Society)',
+      zh: 'SPIRIT 电影社（校园影像放映与交流社团）',
+    },
+    role: { en: 'Film Curator and Discussion Moderator', zh: '电影策展人、映后讨论主持' },
+    period: { en: 'Sep. 2025 – Sep. 2026', zh: '2025 年 9 月 – 2026 年 9 月' },
+    summary: {
+      en: 'Curated screenings of art cinema, independent documentaries and rarely screened works, with a particular focus on marginalised voices, underrepresented communities and cinematic practices beyond mainstream distribution.',
+      zh: '策划艺术电影、独立纪录片与难得一见的影像作品放映，尤其关注边缘群体、代表性不足的社群以及主流发行体系之外的影像实践。',
+    },
+    body: [
+      {
+        en: 'Curated screenings of art cinema, independent documentaries and rarely screened works, with a particular focus on marginalised voices, underrepresented communities and cinematic practices beyond mainstream distribution.',
+        zh: '策划艺术电影、独立纪录片与难得一见的影像作品放映，尤其关注边缘群体、代表性不足的社群以及主流发行体系之外的影像实践。',
+      },
+      {
+        en: 'Moderated post-screening discussions, encouraging critical engagement with film aesthetics, cultural representation and the social realities of marginalised lives.',
+        zh: '主持映后讨论，鼓励观众对电影美学、文化再现与边缘群体的社会现实进行批判性思考。',
+      },
+      {
+        en: 'Collaborated with the Cui Yongyuan Oral History Center, Aotujing (凹凸镜) and FIRST International Film Festival.',
+        zh: '与崔永元口述历史研究中心、凹凸镜及 FIRST 青年电影展合作。',
+      },
+    ],
+    imageLabel: { en: 'Campus film screenings', zh: '校园影像放映' },
+    // image: '/images/spirit-film.jpg',
+  },
+  {
     slug: 'old-things-family-museum',
     title: {
       en: 'Old Things (老东西) · AI-Powered Family Museum',
@@ -518,35 +547,6 @@ export const CURATORIAL_PROJECTS: CuratorialProject[] = [
     ],
     imageLabel: { en: 'Rice-farming heritage exhibition', zh: '稻作农业遗产展' },
     // image: '/images/yuanhe-rice-museum.jpg',
-  },
-  {
-    slug: 'spirit-film',
-    title: {
-      en: 'SPIRIT Film (Campus Film Screening & Exchange Society)',
-      zh: 'SPIRIT 电影社（校园影像放映与交流社团）',
-    },
-    role: { en: 'Film Curator and Discussion Moderator', zh: '电影策展人、映后讨论主持' },
-    period: { en: 'Sep. 2025 – Sep. 2026', zh: '2025 年 9 月 – 2026 年 9 月' },
-    summary: {
-      en: 'Curated screenings of art cinema, independent documentaries and rarely screened works, with a particular focus on marginalised voices, underrepresented communities and cinematic practices beyond mainstream distribution.',
-      zh: '策划艺术电影、独立纪录片与难得一见的影像作品放映，尤其关注边缘群体、代表性不足的社群以及主流发行体系之外的影像实践。',
-    },
-    body: [
-      {
-        en: 'Curated screenings of art cinema, independent documentaries and rarely screened works, with a particular focus on marginalised voices, underrepresented communities and cinematic practices beyond mainstream distribution.',
-        zh: '策划艺术电影、独立纪录片与难得一见的影像作品放映，尤其关注边缘群体、代表性不足的社群以及主流发行体系之外的影像实践。',
-      },
-      {
-        en: 'Moderated post-screening discussions, encouraging critical engagement with film aesthetics, cultural representation and the social realities of marginalised lives.',
-        zh: '主持映后讨论，鼓励观众对电影美学、文化再现与边缘群体的社会现实进行批判性思考。',
-      },
-      {
-        en: 'Collaborated with the Cui Yongyuan Oral History Center, Aotujing (凹凸镜) and FIRST International Film Festival.',
-        zh: '与崔永元口述历史研究中心、凹凸镜及 FIRST 青年电影展合作。',
-      },
-    ],
-    imageLabel: { en: 'Campus film screenings', zh: '校园影像放映' },
-    // image: '/images/spirit-film.jpg',
   },
 ]
 

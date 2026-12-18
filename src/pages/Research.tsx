@@ -6,9 +6,17 @@ import { Reveal } from '../components/Reveal'
 import { PlaceholderFigure } from '../components/PlaceholderFigure'
 import { SectionHeading } from '../components/SectionHeading'
 
+const FEATURED_PROJECTS = ['geographies-of-film-heritage', 'technological-change-film-media']
+
 export function Research() {
   const { pick } = useLang()
   const [openGroups, setOpenGroups] = useState<Record<string, boolean>>({})
+  const [openProjects, setOpenProjects] = useState(false)
+
+  const featuredProjects = RESEARCH_PROJECTS.filter((p) => FEATURED_PROJECTS.includes(p.slug)).sort(
+    (a, b) => FEATURED_PROJECTS.indexOf(a.slug) - FEATURED_PROJECTS.indexOf(b.slug),
+  )
+  const otherProjects = RESEARCH_PROJECTS.filter((p) => !FEATURED_PROJECTS.includes(p.slug))
 
   const allOpen = PUBLICATIONS.every((g) => openGroups[g.key])
   const toggleAll = () => {
@@ -209,8 +217,8 @@ export function Research() {
             <SectionHeading kicker={pick({ en: 'Projects', zh: '项目' })} title={pick(UI.researchProjects)} />
           </Reveal>
 
-          <div className="grid-3">
-            {RESEARCH_PROJECTS.map((project) => (
+          <div className="grid-2">
+            {featuredProjects.map((project) => (
               <Reveal key={project.slug}>
                 <article className="card">
                   <Link to={`/research/${project.slug}`} className="card__preview" aria-label={pick(project.title)}>
@@ -232,6 +240,54 @@ export function Research() {
               </Reveal>
             ))}
           </div>
+
+          {otherProjects.length > 0 ? (
+            <div className="pub-group projects-more">
+              <button
+                type="button"
+                className="pub-group__toggle"
+                aria-expanded={openProjects}
+                onClick={() => setOpenProjects((v) => !v)}
+              >
+                <span className="pub-group__label">
+                  {pick({ en: 'Other Research Projects', zh: '其他研究项目' })}
+                </span>
+                <span className="pub-group__count">{otherProjects.length}</span>
+                <span className="pub-group__chevron" aria-hidden="true" />
+              </button>
+              {openProjects ? (
+                <div className="pub-group__body">
+                  <div className="grid-3">
+                    {otherProjects.map((project) => (
+                      <Reveal key={project.slug}>
+                        <article className="card">
+                          <Link
+                            to={`/research/${project.slug}`}
+                            className="card__preview"
+                            aria-label={pick(project.title)}
+                          >
+                            <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" />
+                          </Link>
+                          <div className="card__body">
+                            <div className="card__meta">
+                              <span className="tag">{pick(project.type)}</span>
+                            </div>
+                            <h3 className="card__title">
+                              <Link to={`/research/${project.slug}`}>{pick(project.title)}</Link>
+                            </h3>
+                            <div className="card__role">
+                              {pick(project.role)} · {pick(project.period)}
+                            </div>
+                            <p className="card__teaser">{pick(project.summary)}</p>
+                          </div>
+                        </article>
+                      </Reveal>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       </section>
     </div>

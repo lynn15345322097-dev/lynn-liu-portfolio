@@ -45,7 +45,7 @@ export const UI = {
 
   // Navigation
   navResearch: { en: 'Research', zh: '研究' },
-  navDigital: { en: 'Digital & Creative', zh: '数字与创意' },
+  navDigital: { en: 'Digital Lab', zh: '数字实验室' },
   navCuratorial: { en: 'Curatorial', zh: '策展' },
   navAwards: { en: 'Awards', zh: '奖项' },
   navPhilosophy: { en: 'Beyond the CV', zh: '简历之外' },
@@ -74,8 +74,8 @@ export const UI = {
   rdPeriod: { en: 'Period', zh: '时间' },
   rdFunder: { en: 'Funder / Host', zh: '基金 / 主办单位' },
 
-  // Digital & Creative page
-  digitalTitle: { en: 'Digital & Creative', zh: '数字与创意' },
+  // Digital Lab page
+  digitalTitle: { en: 'Digital Lab', zh: '数字实验室' },
   wdOverview: { en: 'Overview', zh: '项目概述' },
   wdDetails: { en: 'Project Details', zh: '项目信息' },
   wdProgramme: { en: 'Programme / Context', zh: '项目 / 背景' },

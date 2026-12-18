@@ -1959,3 +1959,8 @@ p {
   .page-title { font-size: 32px; }
   .section-title { font-size: 28px; }
 }
+
+/* Research projects — two featured cards first, the rest collapsed below */
+.projects-more {
+  margin-top: var(--spacing-xl);
+}
