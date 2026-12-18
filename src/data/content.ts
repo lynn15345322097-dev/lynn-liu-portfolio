@@ -353,6 +353,9 @@ export interface Work {
   image?: string
   /** Screenshots for a project walkthrough, separate from its cover. */
   gallery?: { src: string; title: Bi; caption: Bi }[]
+  galleryTitle?: Bi
+  sections?: { title: Bi; body: Bi }[]
+  references?: { label: Bi; href: string }[]
   imageCaption?: Bi
 }
 
@@ -469,38 +472,114 @@ export const WORKS: Work[] = [
   {
     slug: 'sanjiang-team-guangxi',
     title: {
-      en: 'Sanjiang Team, Guangxi · Tsinghua University Rural Revitalisation Workstation',
-      zh: '广西三江团队 · 清华大学乡村振兴工作站',
+      en: 'A Portrait of Sanjiang',
+      zh: '《三江风物志》',
     },
-    programme: { en: 'Tsinghua University Rural Revitalisation Workstation', zh: '清华大学乡村振兴工作站' },
-    role: { en: 'Head of Publicity', zh: '宣传负责人' },
+    programme: {
+      en: 'Sanjiang Team, Guangxi · Tsinghua University Rural Revitalisation Workstation',
+      zh: '清华大学乡村振兴工作站 · 广西三江支队',
+    },
+    role: { en: 'AIGC Director, Co-planner & Editor', zh: 'AIGC 总导演、策划与剪辑' },
     date: { en: 'Feb. 2026', zh: '2026 年 2 月' },
     summary: {
-      en: 'A generative AI project reinterpreting local folk painting traditions through digital media.',
-      zh: '一个以生成式人工智能重新阐释当地民间绘画传统的数字创作项目。',
+      en: 'An AIGC short film drawing on Sanjiang folk painting to interpret Dong cultural heritage and local landscapes.',
+      zh: '以三江农民画为视觉语言，将侗族文化遗产与地方景观转化为生成式影像的短片。',
     },
     body: [
       {
-        en: 'Directed A Portrait of Sanjiang, a generative AI project reinterpreting local folk painting traditions through digital media.',
-        zh: '策划并主导《三江图景》，以生成式人工智能通过数字媒介重新阐释当地民间绘画传统。',
+        en: 'An AIGC short film developed through fieldwork in Sanjiang, Guangxi. Drawing on the visual language of local folk painting, it brings together Dong cultural heritage, everyday practices and regional cultural-tourism resources.',
+        zh: '一部在广西三江田野实践中开展创作的 AIGC 短片。作品借鉴当地农民画的视觉语言，呈现侗族文化遗产、日常文化实践与地方文旅资源。',
+      },
+    ],
+    sections: [
+      {
+        title: { en: 'Fieldwork & context', zh: '田野与创作背景' },
+        body: {
+          en: 'The project grew out of fieldwork with Tsinghua University’s Sanjiang team, including visits to Dong villages, heritage workshops and cultural-tourism sites. Interviews and oral-history collection informed the team’s understanding of local architecture, cultural practices and heritage transmission.',
+          zh: '项目源于清华大学三江支队的田野实践，走访侗族村落、非遗工坊及文旅景区。团队通过访谈与口述史采集，了解当地传统建筑、文化实践与非遗传承。',
+        },
       },
       {
-        en: 'Explored how generative AI can facilitate the cross-media interpretation of regional cultural heritage and intangible cultural traditions.',
-        zh: '探索生成式人工智能如何促进地域文化遗产与非物质文化遗产的跨媒介阐释。',
+        title: { en: 'Visual approach', zh: '视觉转译' },
+        body: {
+          en: 'Sanjiang farmer painting draws on Dong decorative traditions and everyday rural life, using dense compositions, expressive forms and strong colour contrasts. Its material history includes plant-derived indigo, soot and earth pigments. The film translates this visual language into generated imagery of local architecture and cultural practices, with Dong Grand Song as its background music.',
+          zh: '三江农民画与侗族装饰传统及乡村日常生活相联系，以饱满构图、夸张造型和强烈色彩对比见长。其材料传统包括植物提取的蓝靛，以及锅灰、红泥等天然色料。影片借鉴这一视觉语言，以生成式影像重新阐释地方建筑与文化实践，并以侗族大歌作为背景音乐。',
+        },
       },
       {
-        en: 'Work published through the official channels of Tsinghua University’s Rural Revitalisation Workstation and local cultural authorities.',
-        zh: '作品通过清华大学乡村振兴工作站及当地文化主管部门的官方渠道发布。',
+        title: { en: 'My contribution', zh: '我的工作' },
+        body: {
+          en: 'As head of publicity for the fieldwork team, I served as the film’s AIGC director, co-planner and editor. The work was published through Tsinghua University’s Rural Revitalisation Workstation channels and jointly promoted with local cultural-tourism authorities.',
+          zh: '担任支队宣传组组长，并在作品中负责 AIGC 总导演、共同策划与剪辑工作。作品通过清华大学乡村振兴工作站官方渠道发布，并与当地文旅部门联合宣发。',
+        },
       },
     ],
     links: [
       {
-        label: { en: 'Watch the AIGC video on Douyin', zh: '在抖音观看 AIGC 短片' },
-        href: 'https://v.douyin.com/IyGHIGKqY9I/',
+        label: { en: 'Watch the film on Douyin', zh: '在抖音观看短片' },
+        href: 'https://www.douyin.com/video/7654422894507773203',
+      },
+      {
+        label: { en: 'Watch on WeChat Channels', zh: '在视频号观看' },
+        href: 'https://weixin.qq.com/sph/AV8YXY77uK',
       },
     ],
-    imageLabel: { en: 'A Portrait of Sanjiang (generative AI)', zh: '《三江图景》（生成式人工智能）' },
-    // image: '/images/sanjiang.jpg',
+    imageLabel: { en: 'Wind-and-rain bridge, a still from A Portrait of Sanjiang', zh: '《三江风物志》中的风雨桥画面' },
+    image: '/images/sanjiang/wind-rain-bridge.webp',
+    imageCaption: {
+      en: 'This generated scene draws on Sanjiang’s wind-and-rain bridge tradition. At Chengyang Yongji Bridge, mortise-and-tenon joints connect timber components without iron nails; the covered bridge also provides shelter and a place for social gathering. Its heritage value lies in both construction knowledge and community life.',
+      zh: '这一生成式画面借鉴三江风雨桥的建筑传统。以程阳永济桥为例，木构件通过榫卯连接，不使用铁钉；桥廊兼具遮风避雨、休憩与交往的功能，其遗产价值同时体现在营造知识和社区生活中。',
+    },
+    galleryTitle: { en: 'Fieldwork', zh: '田野考察' },
+    // Source: 终版 刘璇 国奖答辩 .pdf, page 9; 答辩补充作品.pdf, page 14.
+    gallery: [
+      {
+        src: '/images/sanjiang/fieldwork.webp',
+        title: { en: 'Singing blessings for a newborn', zh: '为新生儿唱歌祝福' },
+        caption: {
+          en: 'During our Sanjiang field visit, bearers of Dong Grand Song sang to offer blessings for a newborn. One of the bearers also showed us a string instrument he had made himself.',
+          zh: '三江走访期间，侗族大歌传承人为新生儿唱歌祝福。其中一位传承人还向我们展示了他亲手制作的弦乐器。',
+        },
+      },
+      {
+        src: '/images/sanjiang/household-interview.webp',
+        title: { en: 'Household interviews in a timber house', zh: '传统木屋中的入户访谈' },
+        caption: {
+          en: 'Inside a traditional timber house, we spoke with residents about household income, sources of livelihood and everyday life. These conversations grounded our understanding of rural development in the experiences of local families.',
+          zh: '在传统木屋内，我们围绕家庭收入、生计来源与日常生活访谈当地村民，从具体家庭的生活经验出发，理解乡村发展的现实情境。',
+        },
+      },
+      {
+        src: '/images/sanjiang/tea-field-visit.webp',
+        title: { en: 'A visit during the spring tea harvest', zh: '早春茶开采活动考察' },
+        caption: {
+          en: 'A group photograph at the opening ceremony for Sanjiang’s early-spring tea harvest. The visit offered a setting for observing how local production, community participation and cultural expression come together.',
+          zh: '三江早春茶开采仪式现场的合影。此次考察为我们观察地方生产、社区参与与文化表达之间的联系提供了具体场景。',
+        },
+      },
+      {
+        src: '/images/sanjiang/dong-dress-group.webp',
+        title: { en: 'Traditional Dong dress', zh: '身着侗族传统服饰，与传承人合影' },
+        caption: {
+          en: 'A group photograph with a bearer of Dong Grand Song during the Sanjiang visit, with team members wearing traditional Dong dress. The blue and purple garments feature colourful embroidery along the front panels, cuffs and aprons, paired with elaborate silver-coloured headdresses and layered chest ornaments.',
+          zh: '三江考察期间，团队成员身着侗族传统服饰，与侗族大歌传承人合影。蓝、紫色的服装在衣襟、袖口与围腰处饰以彩色刺绣，搭配造型繁复的银色头饰与层叠胸饰，呈现服饰丰富的装饰细节。',
+        },
+      },
+    ],
+    references: [
+      {
+        label: { en: 'People’s Daily: Chengyang Wind-and-Rain Bridge', zh: '人民日报海外版：程阳风雨桥与木构技艺' },
+        href: 'https://paper.people.com.cn/rmrbhwb/pc/content/202507/19/content_30088808.html',
+      },
+      {
+        label: { en: 'China Writers: Sanjiang farmer painting', zh: '中国作家网：三江农民画的风格与材料' },
+        href: 'https://www.chinawriter.com.cn/n1/2025/1105/c404100-40597219.html',
+      },
+      {
+        label: { en: 'China ICH: Dong Grand Song', zh: '中国非物质文化遗产网：侗族大歌' },
+        href: 'https://www.ihchina.cn/art/detail/id/12465.html',
+      },
+    ],
   },
 ]
 

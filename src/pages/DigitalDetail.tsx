@@ -86,11 +86,24 @@ export function DigitalDetail() {
             ) : null}
           </div>
 
+          {work.sections?.length ? (
+            <section className="work-story" aria-label={pick({ en: 'About the creative process', zh: '创作过程' })}>
+              {work.sections.map((section) => (
+                <Reveal key={section.title.en}>
+                  <article className="work-story__item">
+                    <h2 className="section-subtitle">{pick(section.title)}</h2>
+                    <p className="teaser">{pick(section.body)}</p>
+                  </article>
+                </Reveal>
+              ))}
+            </section>
+          ) : null}
+
           {work.gallery?.length ? (
             <section className="work-gallery" aria-labelledby="work-gallery-title">
               <Reveal>
                 <h2 className="section-subtitle" id="work-gallery-title">
-                  {pick({ en: 'Interface & Interaction', zh: '界面与交互' })}
+                  {pick(work.galleryTitle ?? { en: 'Interface & Interaction', zh: '界面与交互' })}
                 </h2>
                 <p className="caption work-gallery__hint">
                   {pick({ en: 'Select an image to view it in full.', zh: '点击图片，查看完整界面。' })}
@@ -143,6 +156,21 @@ export function DigitalDetail() {
                 />
               </div>
             </Reveal>
+          ) : null}
+
+          {work.references?.length ? (
+            <div className="work-references">
+              <h2 className="section-subtitle">{pick({ en: 'Heritage references', zh: '遗产背景资料' })}</h2>
+              <ul>
+                {work.references.map((reference) => (
+                  <li key={reference.href}>
+                    <a className="pub__link" href={reference.href} target="_blank" rel="noopener noreferrer">
+                      {pick(reference.label)} ↗
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ) : null}
         </div>
       </section>
