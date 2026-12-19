@@ -104,11 +104,6 @@ export const UI = {
   // Footer
   footerExplore: { en: 'Explore', zh: '浏览' },
   footerConnect: { en: 'Connect', zh: '联系' },
-  footerStatusBadge: { en: 'AI Q&A · In development', zh: '人工智能问答 · 开发中' },
-  footerStatus: {
-    en: 'The site is live. The AI Q&A feature is currently under development and not yet open.',
-    zh: '网站已上线。人工智能问答功能正在开发维护中，暂未开放。',
-  },
   copyright: {
     en: 'Copyright © 2026 Lynn Liu. All rights reserved.',
     zh: '版权所有 © 2026 Lynn Liu。保留所有权利。',

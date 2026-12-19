@@ -1982,9 +1982,13 @@ p {
   .section-title { font-size: 28px; }
 }
 
-/* Research projects — two featured cards first, the rest collapsed below */
-.projects-more {
-  margin-top: var(--spacing-xl);
+.project-status {
+  margin-top: var(--spacing-md);
+  padding-top: var(--spacing-sm);
+  border-top: var(--border-thin);
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  color: var(--color-ink-muted);
 }
 
 /* Digital project walkthroughs */
@@ -2098,61 +2102,4 @@ p {
 
 @media (max-width: 768px) {
   .work-gallery__grid { grid-template-columns: 1fr; }
-}
-
-/* Footer status notice — e.g. AI Q&A in development */
-.footer__notice {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--spacing-sm);
-  margin-top: var(--spacing-xl);
-  padding-top: var(--spacing-sm);
-  border-top: var(--border-thin);
-}
-
-.footer__notice-badge {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 5px 14px;
-  border: var(--border);
-  border-radius: var(--radius-pill);
-  background: var(--color-canvas);
-  font-family: var(--font-button);
-  font-size: var(--text-caption);
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--color-ink);
-}
-
-.footer__notice-badge::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-sun);
-  border: 1.5px solid var(--color-ink);
-}
-
-.footer__notice-text {
-  font-size: var(--text-caption);
-  line-height: var(--leading-caption);
-  color: var(--color-ink-muted);
-}
-
-.footer__notice + .footer__bottom {
-  margin-top: var(--spacing-md);
-}
-
-/* Research projects sub-heading — Main Projects above the two featured cards */
-.projects-subhead {
-  margin: 0 0 var(--spacing-lg);
-  font-family: var(--font-heading-3);
-  font-size: var(--text-heading-3);
-  line-height: var(--leading-heading-3);
-  font-weight: var(--font-weight-heading-3);
-  letter-spacing: var(--tracking-heading-3);
-  color: var(--color-ink);
 }

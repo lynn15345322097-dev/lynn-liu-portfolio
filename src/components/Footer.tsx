@@ -44,11 +44,6 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="footer__notice">
-          <span className="footer__notice-badge">{pick(UI.footerStatusBadge)}</span>
-          <span className="footer__notice-text">{pick(UI.footerStatus)}</span>
-        </div>
-
         <div className="footer__bottom">{pick(UI.copyright)}</div>
       </div>
     </footer>

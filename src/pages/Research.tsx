@@ -12,13 +12,17 @@ const FEATURED_PROJECTS = ['geographies-of-film-heritage', 'technological-change
 export function Research() {
   const { pick } = useLang()
   const [openGroups, setOpenGroups] = useState<Record<string, boolean>>({})
-  const [openProjects, setOpenProjects] = useState(false)
+  const [openProjectGroups, setOpenProjectGroups] = useState<Record<string, boolean>>({})
   const [zoom, setZoom] = useState<{ src: string; label: string } | null>(null)
 
   const featuredProjects = RESEARCH_PROJECTS.filter((p) => FEATURED_PROJECTS.includes(p.slug)).sort(
     (a, b) => FEATURED_PROJECTS.indexOf(a.slug) - FEATURED_PROJECTS.indexOf(b.slug),
   )
   const otherProjects = RESEARCH_PROJECTS.filter((p) => !FEATURED_PROJECTS.includes(p.slug))
+  const projectGroups = [
+    { key: 'relevant', label: { en: 'Most Relevant Projects', zh: '最相关项目' }, projects: featuredProjects, grid: 'grid-2' },
+    { key: 'other', label: { en: 'Other Projects', zh: '其他项目' }, projects: otherProjects, grid: 'grid-3' },
+  ]
 
   const allOpen = PUBLICATIONS.every((g) => openGroups[g.key])
   const toggleAll = () => {
@@ -229,88 +233,58 @@ export function Research() {
         </div>
       </section>
 
-      {/* Projects — newest first */}
+      {/* Research projects — independently collapsible project groups. */}
       <section className="section band-subtle">
         <div className="container">
           <Reveal>
             <SectionHeading kicker={pick({ en: 'Projects', zh: '项目' })} title={pick(UI.researchProjects)} />
           </Reveal>
 
-          <Reveal>
-            <h3 className="projects-subhead">{pick({ en: 'Main Projects', zh: '主要项目' })}</h3>
-          </Reveal>
-
-          <div className="grid-2">
-            {featuredProjects.map((project) => (
-              <Reveal key={project.slug}>
-                <article className="card">
-                  <Link to={`/research/${project.slug}`} className="card__preview" aria-label={pick(project.title)}>
-                    <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" fit={project.imageFull ? 'contain' : undefined} />
-                  </Link>
-                  <div className="card__body">
-                    <div className="card__meta">
-                      <span className="tag">{pick(project.type)}</span>
-                    </div>
-                    <h3 className="card__title">
-                      <Link to={`/research/${project.slug}`}>{pick(project.title)}</Link>
-                    </h3>
-                    <div className="card__role">
-                      {pick(project.role)} · {pick(project.period)}
-                    </div>
-                    <p className="card__teaser">{pick(project.summary)}</p>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-
-          {otherProjects.length > 0 ? (
-            <div className="pub-group projects-more">
-              <button
-                type="button"
-                className="pub-group__toggle"
-                aria-expanded={openProjects}
-                onClick={() => setOpenProjects((v) => !v)}
-              >
-                <span className="pub-group__label">
-                  {pick({ en: 'Other Research Projects', zh: '其他研究项目' })}
-                </span>
-                <span className="pub-group__count">{otherProjects.length}</span>
-                <span className="pub-group__chevron" aria-hidden="true" />
-              </button>
-              {openProjects ? (
-                <div className="pub-group__body">
-                  <div className="grid-3">
-                    {otherProjects.map((project) => (
+          {projectGroups.filter((group) => group.projects.length > 0).map((group) => (
+            <div className="pub-group" key={group.key}>
+              <h3 style={{ margin: 0 }}>
+                <button
+                  type="button"
+                  className="pub-group__toggle"
+                  aria-expanded={Boolean(openProjectGroups[group.key])}
+                  aria-controls={`project-group-${group.key}`}
+                  onClick={() => setOpenProjectGroups((current) => ({ ...current, [group.key]: !current[group.key] }))}
+                >
+                  <span className="pub-group__label">{pick(group.label)}</span>
+                  <span className="pub-group__count">{group.projects.length}</span>
+                  <span className="pub-group__chevron" aria-hidden="true" />
+                </button>
+              </h3>
+              <div className="pub-group__body" id={`project-group-${group.key}`} hidden={!openProjectGroups[group.key]}>
+                {openProjectGroups[group.key] ? (
+                  <div className={group.grid}>
+                    {group.projects.map((project) => (
                       <Reveal key={project.slug}>
                         <article className="card">
-                          <Link
-                            to={`/research/${project.slug}`}
-                            className="card__preview"
-                            aria-label={pick(project.title)}
-                          >
+                          <Link to={`/research/${project.slug}`} className="card__preview" aria-label={pick(project.title)}>
                             <PlaceholderFigure label={pick(project.imageLabel)} src={project.image} ratio="wide" fit={project.imageFull ? 'contain' : undefined} />
                           </Link>
                           <div className="card__body">
                             <div className="card__meta">
                               <span className="tag">{pick(project.type)}</span>
                             </div>
-                            <h3 className="card__title">
+                            <h4 className="card__title">
                               <Link to={`/research/${project.slug}`}>{pick(project.title)}</Link>
-                            </h3>
+                            </h4>
                             <div className="card__role">
                               {pick(project.role)} · {pick(project.period)}
                             </div>
                             <p className="card__teaser">{pick(project.summary)}</p>
+                            {project.status ? <p className="project-status">{pick(project.status)}</p> : null}
                           </div>
                         </article>
                       </Reveal>
                     ))}
                   </div>
-                </div>
-              ) : null}
+                ) : null}
+              </div>
             </div>
-          ) : null}
+          ))}
         </div>
       </section>
       {zoom ? <Lightbox src={zoom.src} label={zoom.label} onClose={() => setZoom(null)} /> : null}

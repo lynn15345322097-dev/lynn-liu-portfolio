@@ -24,16 +24,16 @@ export const SITE_IMAGES = {
 export const BIO: { paragraphs: Bi[] } = {
   paragraphs: [
     {
-      en: 'My research began with questions of representation in Chinese cinema. As an undergraduate, I explored how cinematic narratives shape our understanding of gender, rural identities and ethnic minority cultures. I was particularly interested in the tensions between individual experiences and dominant cultural narratives, from the representation of female athletes to the negotiation of cultural memory among young filmmakers from ethnic minority backgrounds.',
-      zh: '我的研究始于对中国电影中再现问题的追问。本科阶段，我探讨电影叙事如何塑造我们对性别、乡村身份与少数民族文化的理解。我尤其关注个体经验与主流文化叙事之间的张力，从女性运动员的再现，到少数民族青年导演对文化记忆的协商。',
+      en: 'As an undergraduate, I explored the tensions between individual experience and broader social change through cinema. My studies examined representations of female athletes, emotional relationships in rural China amid modernisation through art cinema such as Return to Dust, and cultural memory in the work of young filmmakers from ethnic minority backgrounds.',
+      zh: '本科阶段，我通过电影探讨个体经验与更广泛的社会变迁之间的张力。我的研究涉及女性运动员的银幕再现，通过《隐入尘烟》等艺术电影考察现代化转型中中国乡村社会的情感关系，以及少数民族青年导演作品中的文化记忆。',
     },
     {
-      en: 'During my master’s studies, my interests gradually extended from what cinema represents to the material and cultural conditions that make cinema possible. My training in art theory, aesthetics and art criticism led me to explore the relationships between different artistic media, including the historical and aesthetic affinities between traditional Chinese folding screens and the cinematic screen.',
-      zh: '硕士阶段，我的兴趣逐渐从电影再现了什么，延伸至是什么物质与文化条件让电影成为可能。艺术理论、美学与艺术批评的训练，引领我去探索不同艺术媒介之间的关系，包括中国传统屏风与电影银幕之间在历史与美学上的亲缘性。',
+      en: 'During my master’s studies, my training in art theory, aesthetics and art criticism broadened my interests beyond cinematic representation to encompass the material and cultural conditions of cinema. Within this broader exploration, I examined relationships between artistic media, including the historical and aesthetic affinities between traditional Chinese folding screens and the cinematic screen.',
+      zh: '硕士阶段，艺术理论、美学与艺术批评的学习，使我的兴趣从电影再现拓展至电影的物质与文化条件。在这一更广泛的探索中，我考察不同艺术媒介之间的关系，包括中国传统屏风与电影银幕在历史与美学上的亲缘性。',
     },
     {
-      en: 'Alongside my degree, I pursued two micro-programmes in Digital Cultural Heritage and Museum Management and Intelligent Audiovisual Media and Interaction. My engagement with museology opened up a new set of questions about how cinema is collected, preserved, exhibited and remembered.',
-      zh: '在攻读学位的同时，我还修读了两门微专业：数字文化遗产与博物馆管理、智能视听媒介与交互。博物馆学的学习为我打开了一组全新的问题：电影如何被收藏、保存、展示与记忆。',
+      en: 'Alongside my degree, I pursued two micro-programmes: Digital Cultural Heritage and Museum Management and Intelligent Audiovisual Media and Interaction. My engagement with museology opened up new questions about how cinema is collected, preserved, exhibited and remembered.',
+      zh: '在攻读学位的同时，我还修读了两门微专业：数字文化遗产与博物馆管理、智能视听媒介与交互。博物馆学的学习引发了新的思考：电影如何被收藏、保存、展示与记忆。',
     },
     {
       en: 'These questions have taken me to film museums, archives, former film studios and private collections across China. Drawing on museology, media archaeology and digital humanities, my current research examines how audiovisual heritage is organised, interpreted and made accessible, with particular attention to the material histories, local memories and cultural practices that often remain overlooked.',
@@ -46,6 +46,10 @@ export const BIO: { paragraphs: Bi[] } = {
     {
       en: 'I have since been exploring digital mapping, database design and knowledge organisation in my research. I am particularly interested in how digital infrastructures shape what can be discovered, remembered and creatively reimagined, and how they might accommodate forms of cultural knowledge that resist standardisation.',
       zh: '此后，我在研究中持续探索数字制图、数据库设计与知识组织。我尤其关注数字基础设施如何塑造什么可以被发现、被记忆与被创造性重新想象，以及它们如何容纳那些抗拒标准化的文化知识形式。',
+    },
+    {
+      en: 'I hope to explore how digital platforms and collaborative workshops can reveal connections between heritage objects, people, places and memories, and inspire new forms of creative expression.',
+      zh: '我希望探索数字平台与协作工作坊如何揭示遗产对象、人物、地点与记忆之间的联系，并激发新的创造性表达。',
     },
   ],
 }
@@ -139,6 +143,8 @@ export interface ResearchProject {
   period: Bi
   /** One-line summary for the card. */
   summary: Bi
+  /** Current project availability or maintenance status. */
+  status?: Bi
   /** Detail-page paragraphs, in order. */
   body: Bi[]
   imageLabel: Bi
@@ -230,6 +236,10 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     summary: {
       en: 'Fieldwork at nearly 30 film-heritage exhibition sites, and Film Geo Atlas, a GIS-based research platform.',
       zh: '在近 30 处电影遗产展示场所开展田野调查，并开发基于 GIS 的研究平台 Film Geo Atlas。',
+    },
+    status: {
+      en: 'The website has been deployed. Its AI Q&A feature is under maintenance, and the website is not yet open to the public.',
+      zh: '网站已部署上线，人工智能问答功能正在维护中，目前整个网站暂不对公众开放。',
     },
     body: [
       {

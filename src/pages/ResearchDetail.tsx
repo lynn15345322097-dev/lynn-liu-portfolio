@@ -72,6 +72,7 @@ export function ResearchDetail() {
                   </p>
                 ))}
               </div>
+              {project.status ? <p className="project-status">{pick(project.status)}</p> : null}
             </div>
           </Reveal>
 
