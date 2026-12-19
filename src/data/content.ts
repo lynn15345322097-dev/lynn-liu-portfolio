@@ -379,38 +379,6 @@ export interface Work {
 
 export const WORKS: Work[] = [
   {
-    slug: 'traditional-chinese-imagery-style-consistency',
-    title: {
-      en: 'Evaluating Style Consistency in Text-to-Image Generation of Traditional Chinese Imagery',
-      zh: '传统中国意象文生图生成的风格一致性评估',
-    },
-    programme: {
-      en: 'Capstone Project, Micro-credential in Intelligent Audiovisual Media and Interaction',
-      zh: '智能视听媒介与交互微专业结业项目',
-    },
-    role: { en: 'Project Lead', zh: '项目负责人' },
-    date: { en: 'Apr. – Jul. 2026', zh: '2026 年 4 月 – 7 月' },
-    summary: {
-      en: 'A structured evaluation of AI-generated representations of Chinese landscape painting, opera facial makeup and Dunhuang imagery.',
-      zh: '对 AI 生成的中国山水画、戏曲脸谱和敦煌意象进行结构化评估。',
-    },
-    body: [
-      {
-        en: 'Investigated shifts in cultural meaning when generative AI reproduces traditional Chinese imagery, using landscape painting, Chinese opera facial makeup and Dunhuang imagery as case studies.',
-        zh: '以山水画、戏曲脸谱与敦煌意象为案例，考察生成式人工智能再现中国传统图像时的文化意义变化。',
-      },
-      {
-        en: 'Built a structured, multilevel prompt library and a database of generated images, and designed an evaluation framework covering stylistic features, visual elements, confounding factors and overall completeness.',
-        zh: '建立结构化、多层级提示词库与生成图像数据库，设计涵盖风格特征、视觉元素、混杂因素及整体完整性的评价框架。',
-      },
-      {
-        en: 'Explored how AI can support the study and digital representation of traditional cultural imagery.',
-        zh: '探索人工智能如何支持传统文化图像的研究与数字化表达。',
-      },
-    ],
-    imageLabel: { en: 'Traditional Chinese imagery style consistency evaluation', zh: '中国传统图像风格一致性评估' },
-  },
-  {
     slug: 'illuminations',
     title: { en: 'Illuminations (照见)', zh: '《照见》' },
     programme: {
@@ -630,6 +598,38 @@ export const WORKS: Work[] = [
         href: 'https://www.ihchina.cn/art/detail/id/12465.html',
       },
     ],
+  },
+  {
+    slug: 'traditional-chinese-imagery-style-consistency',
+    title: {
+      en: 'Evaluating Style Consistency in Text-to-Image Generation of Traditional Chinese Imagery',
+      zh: '传统中国意象文生图生成的风格一致性评估',
+    },
+    programme: {
+      en: 'Capstone Project, Micro-credential in Intelligent Audiovisual Media and Interaction',
+      zh: '智能视听媒介与交互微专业结业项目',
+    },
+    role: { en: 'Project Lead', zh: '项目负责人' },
+    date: { en: 'Apr. – Jul. 2026', zh: '2026 年 4 月 – 7 月' },
+    summary: {
+      en: 'A structured evaluation of AI-generated representations of Chinese landscape painting, opera facial makeup and Dunhuang imagery.',
+      zh: '对 AI 生成的中国山水画、戏曲脸谱和敦煌意象进行结构化评估。',
+    },
+    body: [
+      {
+        en: 'Investigated shifts in cultural meaning when generative AI reproduces traditional Chinese imagery, using landscape painting, Chinese opera facial makeup and Dunhuang imagery as case studies.',
+        zh: '以山水画、戏曲脸谱与敦煌意象为案例，考察生成式人工智能再现中国传统图像时的文化意义变化。',
+      },
+      {
+        en: 'Built a structured, multilevel prompt library and a database of generated images, and designed an evaluation framework covering stylistic features, visual elements, confounding factors and overall completeness.',
+        zh: '建立结构化、多层级提示词库与生成图像数据库，设计涵盖风格特征、视觉元素、混杂因素及整体完整性的评价框架。',
+      },
+      {
+        en: 'Explored how AI can support the study and digital representation of traditional cultural imagery.',
+        zh: '探索人工智能如何支持传统文化图像的研究与数字化表达。',
+      },
+    ],
+    imageLabel: { en: 'Traditional Chinese imagery style consistency evaluation', zh: '中国传统图像风格一致性评估' },
   },
 ]
 
