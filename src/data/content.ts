@@ -379,6 +379,38 @@ export interface Work {
 
 export const WORKS: Work[] = [
   {
+    slug: 'traditional-chinese-imagery-style-consistency',
+    title: {
+      en: 'Evaluating Style Consistency in Text-to-Image Generation of Traditional Chinese Imagery',
+      zh: '传统中国意象文生图生成的风格一致性评估',
+    },
+    programme: {
+      en: 'Capstone Project, Micro-credential in Intelligent Audiovisual Media and Interaction',
+      zh: '智能视听媒介与交互微专业结业项目',
+    },
+    role: { en: 'Project Lead', zh: '项目负责人' },
+    date: { en: 'Apr. – Jul. 2026', zh: '2026 年 4 月 – 7 月' },
+    summary: {
+      en: 'A structured evaluation of AI-generated representations of Chinese landscape painting, opera facial makeup and Dunhuang imagery.',
+      zh: '对 AI 生成的中国山水画、戏曲脸谱和敦煌意象进行结构化评估。',
+    },
+    body: [
+      {
+        en: 'Investigated shifts in cultural meaning when generative AI reproduces traditional Chinese imagery, using landscape painting, Chinese opera facial makeup and Dunhuang imagery as case studies.',
+        zh: '以山水画、戏曲脸谱与敦煌意象为案例，考察生成式人工智能再现中国传统图像时的文化意义变化。',
+      },
+      {
+        en: 'Built a structured, multilevel prompt library and a database of generated images, and designed an evaluation framework covering stylistic features, visual elements, confounding factors and overall completeness.',
+        zh: '建立结构化、多层级提示词库与生成图像数据库，设计涵盖风格特征、视觉元素、混杂因素及整体完整性的评价框架。',
+      },
+      {
+        en: 'Explored how AI can support the study and digital representation of traditional cultural imagery.',
+        zh: '探索人工智能如何支持传统文化图像的研究与数字化表达。',
+      },
+    ],
+    imageLabel: { en: 'Traditional Chinese imagery style consistency evaluation', zh: '中国传统图像风格一致性评估' },
+  },
+  {
     slug: 'illuminations',
     title: { en: 'Illuminations (照见)', zh: '《照见》' },
     programme: {
@@ -675,6 +707,10 @@ export const CURATORIAL_PROJECTS: CuratorialProject[] = [
       {
         en: 'An AI-assisted mini-program prototype helping families document memories, organise everyday objects and curate digital exhibitions.',
         zh: '一款 AI 辅助的小程序原型，帮助家庭记录记忆、整理日常物件并策划数字展览。',
+      },
+      {
+        en: 'Explored how participatory digital curation can support the preservation and interpretation of everyday and family heritage. Led one of 38 finalist teams, with six teams receiving awards.',
+        zh: '探索参与式数字策展如何支持日常遗产与家庭遗产的保存及阐释。带领团队进入 38 支决赛队伍，最终共有 6 支团队获奖。',
       },
     ],
     links: [
@@ -1173,7 +1209,7 @@ export const PUBLICATIONS: PublicationGroup[] = [
           en: 'The Visible Mummy: Spatiotemporal Narratives in Film Museums through the Philosophy of Zhuangzi',
           zh: '可见的木乃伊：通过庄子哲学看电影博物馆中的时空叙事',
         },
-        acceptance: { en: 'Abstract accepted.', zh: '摘要入选。' },
+        acceptance: { en: 'Abstract accepted. One of 39 participants selected from more than 500 submissions.', zh: '摘要入选；500 余份投稿中共选出 39 位参会者。' },
         organiser: { en: 'Organised by the School of Film, Xiamen University.', zh: '由厦门大学电影学院主办。' },
         abstract: [
           {
@@ -1260,8 +1296,8 @@ export const PUBLICATIONS: PublicationGroup[] = [
         },
         {
           name: {
-            en: '6th Annual Meeting of the Art History Committee of the Chinese Society for Art Theory',
-            zh: '中国艺术理论学会艺术史专业委员会第六届年会',
+            en: '6th Annual Meeting of the Art History Committee of the Chinese Society for Art Theory and Symposium on “Global Perspectives and Local Expressions in Chinese Art History”',
+            zh: '中国艺术理论学会艺术史专业委员会第六届年会暨“中国艺术史的全球视野与本土表达”学术研讨会',
           },
           date: { en: 'October 2024', zh: '2024 年 10 月' },
           organiser: {
