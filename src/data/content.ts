@@ -961,8 +961,8 @@ export const ESSAY: {
           zh: '正如像我父母这样的农民帮助我的家乡获得国际声誉，却很少出现在家乡的故事中；乡村放映员把电影带到无数村庄，却很少在电影史中占有一席之地。',
         },
         {
-          en: 'When we speak of cinema, we tend to remember films, directors and actors. But what about the machines that made projection possible, the projectionists who travelled between villages, the collectors who rescued discarded equipment, and the communities whose memories of cinema survive largely outside established film histories?',
-          zh: '当我们谈论电影，我们往往记得影片、导演与演员。但那些让放映成为可能的机器呢？那些往返于村庄之间的放映员呢？那些抢救被遗弃设备的收藏者呢？还有那些关于电影的记忆主要存续于既有电影史之外的社群呢？',
+          en: 'When we speak of cinema, mainstream film histories and theoretical discussions have largely been shaped around canonical films, celebrated directors, actors and other prominent figures. Yet what about the machines that made projection possible, the projectionists who travelled between villages, the collectors who rescued discarded equipment, and the communities whose memories of cinema survive largely outside established film histories?',
+          zh: '当我们谈论电影时，主流电影史与理论讨论大多围绕经典影片、知名导演、演员及其他重要人物展开。然而，那些让放映成为可能的机器、往返于村庄之间的放映员、抢救被遗弃设备的收藏者，以及那些电影记忆主要存续于既有电影史之外的社群，又处于怎样的位置？',
         },
         {
           en: '*Where do these histories reside? Who preserves them? And how might they become accessible to others?*',

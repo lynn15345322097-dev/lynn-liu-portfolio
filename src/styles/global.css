@@ -2103,3 +2103,45 @@ p {
 @media (max-width: 768px) {
   .work-gallery__grid { grid-template-columns: 1fr; }
 }
+
+/* A playful invitation to the personal page. */
+.beyond-gate {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+}
+.beyond-gate .page-title { margin-top: var(--spacing-lg); }
+.beyond-gate .lead { margin-top: var(--spacing-md); }
+.beyond-gate__form {
+  display: grid;
+  gap: var(--spacing-sm);
+  max-width: 380px;
+  margin-top: var(--spacing-xl);
+}
+.beyond-gate__form input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: var(--border);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font: inherit;
+}
+.beyond-gate__form input:focus-visible {
+  outline: 3px solid var(--color-feature-blue);
+  outline-offset: 3px;
+}
+.beyond-welcome {
+  width: min(560px, calc(100vw - 32px));
+  max-height: 85vh;
+  overflow: auto;
+  padding: clamp(24px, 5vw, 48px);
+  border: var(--border);
+  border-radius: var(--radius-card, 16px);
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+.beyond-welcome::backdrop { background: rgb(20 30 40 / 48%); }
+.beyond-welcome p { margin-top: var(--spacing-md); }
+.beyond-welcome .btn { margin-top: var(--spacing-xl); }
