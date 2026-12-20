@@ -1446,9 +1446,13 @@ export const AWARDS: Award[] = [
   {
     date: { en: 'Nov. 2026', zh: '2026 年 11 月' },
     title: { en: 'National Scholarship, China', zh: '国家奖学金' },
+    org: {
+      en: 'Awarded by the Ministry of Education of the People’s Republic of China.',
+      zh: '由中华人民共和国教育部颁发。',
+    },
     note: {
-      en: 'Awarded to only two master’s students across the entire faculty that year.',
-      zh: '当年全院仅两名硕士研究生获此奖学金。',
+      en: 'One of only two master’s recipients at the Institute of Arts Studies in 2026. The university-wide award-to-enrolment ratio for master’s students was approximately 2.1%.',
+      zh: '2026 年艺术研究院仅有两名硕士研究生获此奖学金，我是其中之一。全校硕士研究生的获奖人数与在校生人数之比约为 2.1%。',
     },
   },
   {

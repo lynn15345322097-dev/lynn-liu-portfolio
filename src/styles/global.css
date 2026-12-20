@@ -2145,3 +2145,28 @@ p {
 .beyond-welcome::backdrop { background: rgb(20 30 40 / 48%); }
 .beyond-welcome p { margin-top: var(--spacing-md); }
 .beyond-welcome .btn { margin-top: var(--spacing-xl); }
+
+/* Standalone story interaction, using the existing page and button styles. */
+.little-things__content { margin-top: var(--spacing-lg); }
+.little-things__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+.little-things__list {
+  display: grid;
+  gap: var(--spacing-sm);
+  list-style: none;
+  padding: 0;
+  margin-top: var(--spacing-md);
+}
+.little-things__list--intro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.little-things__list .btn { width: 100%; text-align: left; justify-content: flex-start; white-space: normal; }
+.little-things__body { margin-top: var(--spacing-md); }
+.little-things__actions .btn { white-space: normal; }
+@media (max-width: 600px) {
+  .little-things__list--intro { grid-template-columns: 1fr; }
+  .little-things__actions .btn { width: 100%; }
+}

@@ -4,6 +4,7 @@ import { ESSAY, POEM, PHILOSOPHY, POEM_PHOTOS } from '../data/content'
 import { Reveal } from '../components/Reveal'
 import { PlaceholderFigure } from '../components/PlaceholderFigure'
 import { BeyondCvGate } from '../components/BeyondCvGate'
+import { LittleThings } from '../components/LittleThings'
 
 /** Render `**bold**` and `*italic*` inline markers as real emphasis. */
 function renderInline(text: string): ReactNode[] {
@@ -198,6 +199,7 @@ export function ResearchPhilosophy() {
           </Reveal>
         </div>
       </section>
+      <LittleThings />
     </div>
     </BeyondCvGate>
   )
