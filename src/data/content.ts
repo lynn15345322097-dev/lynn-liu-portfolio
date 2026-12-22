@@ -422,7 +422,7 @@ export const WORKS: Work[] = [
       en: 'Inaugural AI Summer School, Peking University',
       zh: '北京大学首届人工智能暑期学校',
     },
-    role: { en: 'Project Team Leader', zh: '项目组长' },
+    role: { en: 'Project Participant', zh: '项目参与者' },
     date: { en: 'Jul. 2026', zh: '2026 年 7 月' },
     summary: {
       en: 'Digital interpretation of historical sites through spatial analysis, heritage documentation and visualisation.',
