@@ -166,7 +166,7 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     type: { en: 'Ministerial-level research project', zh: '省部级科研项目' },
     funder: { en: 'Ministry of Culture and Tourism of China', zh: '文化和旅游部' },
     role: { en: 'Research Contributor', zh: '研究参与者' },
-    period: { en: 'Oct. 2026 – Present', zh: '2026 年 10 月 – 至今' },
+    period: { en: 'Jul. 2026 – Present', zh: '2026 年 7 月 – 至今' },
     summary: {
       en: 'Examining how Chinese cultural subjectivity is articulated through AI-assisted artistic creation.',
       zh: '考察中华文化主体性如何在人工智能辅助的艺术创作中被表达。',
@@ -230,7 +230,7 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
       zh: '电影遗产的地理学：中国电影展示空间制图',
     },
     type: { en: 'Research project', zh: '研究项目' },
-    funder: { en: 'China Film Geo-cultural Research Base', zh: '中国电影地缘文化研究基地' },
+    funder: { en: 'Research Base for Chinese Film Geoculture', zh: '中国电影地缘文化研究基地' },
     role: { en: 'Principal Investigator', zh: '项目负责人' },
     period: { en: 'Apr. 2026 – Present', zh: '2026 年 4 月 – 至今' },
     summary: {
